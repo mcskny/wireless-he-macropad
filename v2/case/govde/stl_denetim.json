@@ -1,0 +1,46 @@
+{
+ "alt_kapak.stl": {
+  "su_gecirmez": true,
+  "yon_tutarli": true,
+  "hacim_mm3": 44495.1,
+  "boyut_mm": [
+   94.3,
+   112.2,
+   15.5
+  ],
+  "govde_sayisi": 1
+ },
+ "led_tipa_x4.stl": {
+  "su_gecirmez": true,
+  "yon_tutarli": true,
+  "hacim_mm3": 23.8,
+  "boyut_mm": [
+   3.5,
+   15.01,
+   1.6
+  ],
+  "govde_sayisi": 4
+ },
+ "switch_plate.stl": {
+  "su_gecirmez": true,
+  "yon_tutarli": true,
+  "hacim_mm3": 4270.4,
+  "boyut_mm": [
+   63.4,
+   82.0,
+   1.5
+  ],
+  "govde_sayisi": 1
+ },
+ "ust_kapak.stl": {
+  "su_gecirmez": true,
+  "yon_tutarli": true,
+  "hacim_mm3": 25012.4,
+  "boyut_mm": [
+   94.3,
+   112.2,
+   16.8
+  ],
+  "govde_sayisi": 1
+ }
+}

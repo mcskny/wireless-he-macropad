@@ -1,0 +1,18 @@
+[package]
+name = "macropad-sim-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "CH585M Macropad v2 kart simülatörü WebAssembly köprüsü"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ch585-core = { git = "https://github.com/mcskny/ch585-emulator", branch = "main" }
+macropad-sim = { path = "../sim" }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

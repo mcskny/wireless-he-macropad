@@ -1,0 +1,20 @@
+{
+ "dosya": "switch_plate.dxf",
+ "varlik_turleri": [
+  "ARC",
+  "LINE"
+ ],
+ "kontur_sayisi": 13,
+ "acik_uc": 0,
+ "dis_olcu_mm": [
+  63.4,
+  82.0
+ ],
+ "kalinlik_mm": 1.5,
+ "kesik": "14.00 x 14.00, R0.3",
+ "kesikler_arasi_en_ince_kopru_mm": 5.0,
+ "kesik_dis_kenar_min_mm": 4.597,
+ "koordinat": "kart koordinati (0,0 = kart sol alt kosesi); plaka sol alt kosesi = (0.00, -2.00)",
+ "step": "switch_plate.step (Z 5,1–6,6, kart koordinatı)",
+ "step_hacim_mm3": 4270.3
+}

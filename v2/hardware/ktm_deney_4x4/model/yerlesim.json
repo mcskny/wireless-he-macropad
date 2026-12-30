@@ -1,0 +1,70 @@
+{
+  "durum": "model; doğrulanmadı; Ø4 merkez delik ve merkez DRV birlikte imkansız",
+  "birim": "mm",
+  "aci_tanimi": "+X yönünden +Y yönüne hassas eksen; KiCad footprint açısı değildir",
+  "sira": [
+    {
+      "sira": "S1",
+      "yuz": "F",
+      "dx": -0.8,
+      "dy": -4.6,
+      "aci_derece": 30,
+      "dekuplaj": {
+        "dx": -4.3,
+        "dy": -2.8,
+        "aci_derece": 0,
+        "vdd_pad_merkez_mesafesi_mm": 2.048,
+        "gap": 0.613
+      },
+      "aday_uzakligi_mm": 0.2,
+      "orijinal_ktm_cakisiyor": true
+    },
+    {
+      "sira": "S2",
+      "yuz": "F",
+      "dx": -0.6,
+      "dy": -4.5,
+      "aci_derece": 26,
+      "dekuplaj": {
+        "dx": -3.9,
+        "dy": -2.5,
+        "aci_derece": 0,
+        "vdd_pad_merkez_mesafesi_mm": 2.016,
+        "gap": 0.605
+      },
+      "aday_uzakligi_mm": 0.1,
+      "orijinal_ktm_cakisiyor": true
+    },
+    {
+      "sira": "S3",
+      "yuz": "F",
+      "dx": 1.4,
+      "dy": -4.3,
+      "aci_derece": 166.4,
+      "dekuplaj": {
+        "dx": 1.2,
+        "dy": -7.9,
+        "aci_derece": 90,
+        "vdd_pad_merkez_mesafesi_mm": 1.916,
+        "gap": 0.569
+      },
+      "aday_uzakligi_mm": 0.3,
+      "orijinal_ktm_cakisiyor": true
+    },
+    {
+      "sira": "S4",
+      "yuz": "B",
+      "dx": 0,
+      "dy": 3,
+      "aci_derece": 90,
+      "dekuplaj": {
+        "dx": -2.7,
+        "dy": 3.5,
+        "aci_derece": 90,
+        "vdd_pad_merkez_mesafesi_mm": 1.887,
+        "gap": 0.55
+      },
+      "delik_cakismasi": true
+    }
+  ]
+}

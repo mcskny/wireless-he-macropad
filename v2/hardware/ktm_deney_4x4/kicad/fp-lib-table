@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Tubitak")(type "KiCad")(uri "${KIPRJMOD}/Tubitak.pretty")(options "")(descr "Proje footprintleri"))
+)

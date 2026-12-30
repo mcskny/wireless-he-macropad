@@ -1,0 +1,17 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+  tinyusb:
+    dependencies: []
+    source:
+      path: components/tinyusb
+      type: local
+    version: 0.15.0~10
+direct_dependencies:
+- espressif/tinyusb
+- idf
+manifest_hash: d5653e823ae222843dc8bbd68a74f696e3c6b3f2bf78412978231c7a5e30bfb8
+target: esp32s3
+version: 3.0.0

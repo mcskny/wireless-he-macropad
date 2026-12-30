@@ -1,0 +1,28 @@
+# Uygulama 3D modeli (v2)
+
+Rev3 kasa + v2 klavye kartı, v1 uygulama renkleriyle. Web Studio ve Mac uygulaması bu modeli kullanıyor.
+
+- Üret: `/Applications/Blender.app/Contents/MacOS/Blender -b v2/case/govde/kasa_v2.blend --python v2/case/uygulama_modeli/uret_model.py`
+  (kaynak .blend değişmez) → `macropad_v2.glb`, `macropad_v2.usdz`, `macropad_v2_uygulama.blend`, `olculer.json`
+- Kur: web için `./web_glb_sikistir.sh` (dedup + Draco; `macropad_v2.glb` 10 MB → `v2/studio/assets/macropad.glb` ~1,9 MB, düğüm/malzeme adları korunur); `macropad_v2.usdz` → `…/examples/macropad_12_idf/mac_app/assets/macropad.usdz`, sonra `mac_app/build_app.sh`.
+- Kasa değişirse: önce `kasa_v2.blend`'i güncelle, sonra bu betiği yeniden çalıştır. Kapak/LED konumu değişirse uygulamalardaki LED sabitlerini (`LED_PITCH`, `LED_PLANE_Y`) `olculer.json`'a göre kontrol et.
+- Uygulamaların beklediği adlar betiğin başında yazılı (HE_KEY_00–11, Node1_001, MX12, _2_1879314_1, Cylinder, Case_Top/Bottom, Switch_Plate, Node_0/J2, LAYER_LED_0–3).
+- Kanal eşlemesi (uygulama tuş indeksi): sütun×4 + satır → MX3=0, MX6=1, MX9=2, MX12=3, MX2=4, MX5=5, MX8=6, MX11=7, MX1=8, MX4=9, MX7=10, MX10=11. Firmware'in v2 kanal sırası netleşince bununla eşleştirilmeli (doğrulanmadı).
+- v1 yedekleri: `v1_macropad.glb.yedek`, `v1_macropad.usdz.yedek`, `v1_Model3D.swift.yedek`, `v1_Wireless_HE_Studio.app.yedek`.
+- Switch'ler (19.11): rev3'ün kutu switch'leri yerine v1 GLB'sindeki gerçek modeller kullanılıyor — 12 Hall switch (`MX12` grubu, kırmızı/siyah, plaka üstünden 8,81 mm aşağıdan başlar) ve katman tuşunda **Cherry MX1A** (`SW2`, PCB'ye lehimli, plakasız; PCB üstünden 3,22 mm aşağıdan başlar). Kaynak: `v1_macropad.glb.yedek`. Önizleme: `onizleme_switchler.png`.
+- PCB dokusu (19.11): `python3 v2/case/uygulama_modeli/pcb_doku.py` KiCad katmanlarından (F/B.Cu, Mask, Silkscreen) `pcb_ust.png` / `pcb_alt.png` üretir (24 px/mm, Chromium ile rasterleştirme). PCB değişirse ÖNCE bunu, sonra `uret_model.py`'yi çalıştır. Önizleme: `onizleme_pcb.png`.
+- Katman switch'i (SW2) `MX12` grubunun dışında: patlatılmış görünümde Hall switch'ler kalkar, SW2 PCB'de kalır; katman tuşu kapağı (Node1_001) kendi başına kalkar.
+- Pil (19.11): v1'deki gerçek 18650 modeli (`v2/case/govde/ref/macropadv1_kopya.blend`, dokusu paketli), 65 mm'ye ölçeklenip rev3 pil yatağına konur.
+- NeoPixel (19.11): `./led_glb.sh [STEP]` indirilen SK6812 5050 STEP'ini (kopya: `SK6812_5050.step`) 0,7 ölçekle (3,5 × 3,5 mm) NEO1–NEO12 footprint'lerine koyup `neopixel_ledler.glb` üretir (geçici PCB kopyası; asıl PCB'ye dokunmaz). LED'ler `Node_0`'ın parçası, PCB ile birlikte gizlenir/görünür.
+- Tam yeniden üretim sırası: `pcb_doku.py` → `led_glb.sh` → `parca_glb.sh` → `uret_model.py` → `web_glb_sikistir.sh` + USDZ kopyala → `build_app.sh`.
+- Tuş kapağı ve sap (21.11): HE_KEY_00–11 artık v1'in tuş kapağı modeli (alt z = switch altı + 12,18 mm). Hall switch'in sapı (stem) gövdeden ayrı nesne: `HallStem_XX`, `MX12` grubunda (patlatılmış görünümde switch'te kalır). Uygulamalar (Model3D.swift, model3d.js) basışta sapı kapakla aynı miktar indirir. Üst delikten görünen iç gövde gerçek switch'teki gibi siyah (v1 malzemesi).
+- Yarı saydamlık ve katman switch'i (21.11): Hall switch'in kırmızı üst gövdesi (Material_002) yarı saydam (alfa 0,72; uygulamalarda da). Katman tuşu kapağı (Node1_001) v1 modeli; MX1A sapı (Material_006) ayrı nesne `LayerStem`, `SW2` içinde; uygulamalar katman basışında (tık ve donanım) sapı kapakla birlikte 2 mm indirir.
+- Renkler (21.11): enkoder düğmesi metalik siyah (0,08 · metal 0,85 · pürüz 0,42); katman kapağı gri (0,45) ve üst yüzü 12 tuş kapağıyla aynı hizada.
+- Katman switch'i (21.11): MX1A gövdesi beyaz, sapı kahverengi; katman kapağı patlatılmış görünümde tuş kapaklarıyla birlikte kalkar (Model3D.swift, model3d.js).
+- Eksik parçalar (21.11): `./parca_glb.sh` + `parca_model_ata.py` — PCB'de 3D modeli bulunamayan ya da hiç olmayan 10 parçaya (U1 CH585M, Z1 BQ25300, L2, L3, U29, U30, U33, U34, U36, J1) geçici kopyada KiCad standart modelleri atanır → `eksik_parcalar.glb` (referans adlarıyla `Node_0`'a eklenir). L2 (SRN4030) ve J1 (Würth 648102131822) **temsili** model (doğrulanmadı). U1, X1, X2 üstündeki EasyEDA logoları gövde rengine boyanır. Asıl PCB değişmez.
+- PCB dokusu (21.11): pedler HASL (gümüş gri, ENIG değil), çözünürlük 36 px/mm (2340×3600).
+- Boyut (21.11): PCB dokuları modelde JPEG (q85; `pcb_doku.py` PNG + JPG yazar). Web GLB ~1,9 MB, USDZ ~5,3 MB (USDZ'de mesh kopyaları duruyor; SceneKit Draco okumaz).
+- Köpükler (21.11): `v2/case/kopuk/kopuk.json`'dan `Plate_Foam` + `Battery_Foam_0/1` eklenir; uygulamalar patlatılmış 4. aşamada köpüğü plakanın yarısı kadar kaldırır. Ayrıntı: `v2/case/kopuk/OKU_BENI.md`.
+- Pil (21.11): v1 pilinin dokulu gövde malzemesi (uygulamalarda pembe görünüyordu) mesh düzeyinde düz mavi `Pil_Govde` ile değiştirilir; metal uçlar kalır.
+- Patlatma 5. aşama (21.11): "PCB ve alt kapak" — PCB (Node_0, J2) ve katman switch'i (SW2) 28 mm kalkar, üstteki katmanlar da yukarı kayar (kapak 120, üst parçalar 80, plaka 48, plaka köpüğü 38 mm); alt köpük ve pil görünür. Web: model3d.js EXPLODED_*_OFFSETS, page_ozellikler.js STAGES; Mac: Model3D.swift lift(), Native.swift FeaturesView.
+- Fiş ve kablolar (21.11): J1'e (pil) beyaz 2 pinli fiş + kırmızı (+, pilin ön ucuna) ve siyah (−, gövde boyunca arka uca) kablo; J3'e (enkoder) beyaz 5 pinli JST SH fiş + 5 renkli kablo (enkoder A/C/B ve düğme pinlerine). Kasadaki gecit_J1 / gecit_J3_enc geçitlerinden geçer. Fiş ölçüleri ve kablo yolu temsili (doğrulanmadı). Nesneler: Battery_Plug, Encoder_Plug, Cable_Battery_Pos/Neg, Cable_Encoder_0–4 (kartın parçası değil; 5. patlatma aşamasında yerinde kalır).

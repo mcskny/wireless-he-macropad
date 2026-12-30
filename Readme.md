@@ -35,7 +35,7 @@ Analog Hall sensors (DRV5055 here) draw current all the time. On a wireless boar
 | Analog sensor power | MOSFET-switched rail | Switchable low-noise LDO + digital wake-up sensor per key |
 | Status | Built and bench-tested | PCB routed, not manufactured; firmware tested in emulation |
 
-v2 figures are design targets. v2 hardware files will be published after the first boards are tested.
+v2 figures are design targets. v2 design files are in [`v2/`](v2/); the board has not been manufactured or tested yet.
 
 ## Progress: v1 vs v2
 
@@ -166,6 +166,8 @@ Studio: see the [Studio README](examples/macropad_12_idf/mac_app/README.md) (mac
 ---
 
 ## v2 — CH585M (in development)
+
+See [`v2/`](v2/) ([`v2/README.md`](v2/README.md)) for design files, firmware, simulator, web Studio and case files.
 
 Both the keyboard and the dongle move to the **WCH CH585M** (RISC-V, USB 2.0 HS, BLE 5.4, 2.4 GHz radio) for high polling rates wired and wireless.
 

@@ -1,0 +1,894 @@
+{
+  "durum": "model, doğrulanmadı",
+  "hesap": "8 komşu en fazla; +/−%5.4 tüm alan için; komşular bağımsız tüm strokta",
+  "tuslar": [
+    {
+      "tus": "K11",
+      "komsu_sayisi": 3,
+      "bos_tek_mT": 3.458718545005944,
+      "bos_komsulu_mT": 3.7432349392549016,
+      "bos_komsulu_ust_mT": 3.7432349392549016,
+      "tetik_tek_tip_mm": 0.7491706347321003,
+      "tetik_komsulu_tip_mm": 0.5626593390610948,
+      "tetik_en_gec_mm": 1.1315212031369282,
+      "tetik_en_erken_mm": 0.04226704555980016,
+      "birakma_tek_tip_mm": 0.11377609619128211,
+      "birakma_komsulu_tip_mm": 0,
+      "birakma_en_erken_mm": 0,
+      "birakma_en_gec_mm": 0.11806578703343487,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": true,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.7432349392549016,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K12",
+          "bos": 0.18455623559075593,
+          "min": 0.09793604185564311,
+          "max": 0.18455623559075593
+        },
+        {
+          "tus": "K21",
+          "bos": 0.06001771460060894,
+          "min": 0.03022669143601883,
+          "max": 0.06001771460060894
+        },
+        {
+          "tus": "K22",
+          "bos": 0.03994244405759246,
+          "min": 0.01886174645631562,
+          "max": 0.03994244405759246
+        }
+      ]
+    },
+    {
+      "tus": "K12",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 3.458718545005944,
+      "bos_komsulu_mT": 3.554766176447592,
+      "bos_komsulu_ust_mT": 3.6402591208852835,
+      "tetik_tek_tip_mm": 0.7491706347321003,
+      "tetik_komsulu_tip_mm": 0.6874740632719065,
+      "tetik_en_gec_mm": 1.2365552052410365,
+      "tetik_en_erken_mm": 0.12444753800272838,
+      "birakma_tek_tip_mm": 0.11377609619128211,
+      "birakma_komsulu_tip_mm": 0.03691389071292937,
+      "birakma_en_erken_mm": 0,
+      "birakma_en_gec_mm": 0.19809171437103082,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.6368952256622245,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K11",
+          "bos": -0.18205830242883625,
+          "min": -0.18205830242883625,
+          "max": -0.09992925321420366
+        },
+        {
+          "tus": "K13",
+          "bos": 0.18455623559075593,
+          "min": 0.09793604185564311,
+          "max": 0.18455623559075593
+        },
+        {
+          "tus": "K21",
+          "bos": -0.006410460378473433,
+          "min": -0.006410460378473433,
+          "max": -0.003046565155414118
+        },
+        {
+          "tus": "K22",
+          "bos": 0.06001771460060894,
+          "min": 0.03022669143601883,
+          "max": 0.06001771460060894
+        },
+        {
+          "tus": "K23",
+          "bos": 0.03994244405759246,
+          "min": 0.01886174645631562,
+          "max": 0.03994244405759246
+        }
+      ]
+    },
+    {
+      "tus": "K13",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 3.458718545005944,
+      "bos_komsulu_mT": 3.554766176447592,
+      "bos_komsulu_ust_mT": 3.6402591208852835,
+      "tetik_tek_tip_mm": 0.7491706347321003,
+      "tetik_komsulu_tip_mm": 0.6874740632719065,
+      "tetik_en_gec_mm": 1.2365552052410365,
+      "tetik_en_erken_mm": 0.12444753800272838,
+      "birakma_tek_tip_mm": 0.11377609619128211,
+      "birakma_komsulu_tip_mm": 0.03691389071292937,
+      "birakma_en_erken_mm": 0,
+      "birakma_en_gec_mm": 0.19809171437103082,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.6368952256622245,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K12",
+          "bos": -0.18205830242883625,
+          "min": -0.18205830242883625,
+          "max": -0.09992925321420366
+        },
+        {
+          "tus": "K14",
+          "bos": 0.18455623559075593,
+          "min": 0.09793604185564311,
+          "max": 0.18455623559075593
+        },
+        {
+          "tus": "K22",
+          "bos": -0.006410460378473433,
+          "min": -0.006410460378473433,
+          "max": -0.003046565155414118
+        },
+        {
+          "tus": "K23",
+          "bos": 0.06001771460060894,
+          "min": 0.03022669143601883,
+          "max": 0.06001771460060894
+        },
+        {
+          "tus": "K24",
+          "bos": 0.03994244405759246,
+          "min": 0.01886174645631562,
+          "max": 0.03994244405759246
+        }
+      ]
+    },
+    {
+      "tus": "K14",
+      "komsu_sayisi": 3,
+      "bos_tek_mT": 3.458718545005944,
+      "bos_komsulu_mT": 3.3302674967992436,
+      "bos_komsulu_ust_mT": 3.415760441236935,
+      "tetik_tek_tip_mm": 0.7491706347321003,
+      "tetik_komsulu_tip_mm": 0.8298463803298674,
+      "tetik_en_gec_mm": 1.300134626712855,
+      "tetik_en_erken_mm": 0.2957258634981926,
+      "birakma_tek_tip_mm": 0.11377609619128211,
+      "birakma_komsulu_tip_mm": 0.21340274627396413,
+      "birakma_en_erken_mm": 0,
+      "birakma_en_gec_mm": 0.3651512061013187,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.412396546013876,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K13",
+          "bos": -0.18205830242883625,
+          "min": -0.18205830242883625,
+          "max": -0.09992925321420366
+        },
+        {
+          "tus": "K23",
+          "bos": -0.006410460378473433,
+          "min": -0.006410460378473433,
+          "max": -0.003046565155414118
+        },
+        {
+          "tus": "K24",
+          "bos": 0.06001771460060894,
+          "min": 0.03022669143601883,
+          "max": 0.06001771460060894
+        }
+      ]
+    },
+    {
+      "tus": "K21",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 3.03828449020212,
+      "bos_komsulu_mT": 3.1379717723633545,
+      "bos_komsulu_ust_mT": 3.223816393686318,
+      "tetik_tek_tip_mm": 1.0886906595892236,
+      "tetik_komsulu_tip_mm": 1.0260451283982615,
+      "tetik_en_gec_mm": 1.5784322729746774,
+      "tetik_en_erken_mm": 0.47631801937039525,
+      "birakma_tek_tip_mm": 0.46901688977412254,
+      "birakma_komsulu_tip_mm": 0.39143215247386015,
+      "birakma_en_erken_mm": 0.26104944385110984,
+      "birakma_en_gec_mm": 0.5480441594419203,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.2238163936863176,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K11",
+          "bos": -0.2348254285799982,
+          "min": -0.2348254285799982,
+          "max": -0.1489808072570349
+        },
+        {
+          "tus": "K12",
+          "bos": 0.046509831464691384,
+          "min": 0.023197616344286107,
+          "max": 0.046509831464691384
+        },
+        {
+          "tus": "K22",
+          "bos": 0.1950676976960846,
+          "min": 0.10395994414559005,
+          "max": 0.1950676976960846
+        },
+        {
+          "tus": "K31",
+          "bos": 0.05317024874927144,
+          "min": 0.02681494033175877,
+          "max": 0.05317024874927144
+        },
+        {
+          "tus": "K32",
+          "bos": 0.039764932831185096,
+          "min": 0.0188015321049589,
+          "max": 0.039764932831185096
+        }
+      ]
+    },
+    {
+      "tus": "K22",
+      "komsu_sayisi": 8,
+      "bos_tek_mT": 3.03828449020212,
+      "bos_komsulu_mT": 2.8249417075072096,
+      "bos_komsulu_ust_mT": 3.0581806195463557,
+      "tetik_tek_tip_mm": 1.0886906595892236,
+      "tetik_komsulu_tip_mm": 1.218816813818124,
+      "tetik_en_gec_mm": 1.7439183222316335,
+      "tetik_en_erken_mm": 0.6003787211407965,
+      "birakma_tek_tip_mm": 0.46901688977412254,
+      "birakma_komsulu_tip_mm": 0.6282221875232049,
+      "birakma_en_erken_mm": 0.5086872077423836,
+      "birakma_en_gec_mm": 0.6690793597761424,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 2.9107863288301727,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K11",
+          "bos": -0.11372991312313965,
+          "min": -0.11372991312313965,
+          "max": -0.05740221139261993
+        },
+        {
+          "tus": "K12",
+          "bos": -0.2348254285799982,
+          "min": -0.2348254285799982,
+          "max": -0.1489808072570349
+        },
+        {
+          "tus": "K13",
+          "bos": 0.046509831464691384,
+          "min": 0.023197616344286107,
+          "max": 0.046509831464691384
+        },
+        {
+          "tus": "K21",
+          "bos": -0.18928860117386584,
+          "min": -0.18928860117386584,
+          "max": -0.10347697114063402
+        },
+        {
+          "tus": "K23",
+          "bos": 0.1950676976960846,
+          "min": 0.10395994414559005,
+          "max": 0.1950676976960846
+        },
+        {
+          "tus": "K31",
+          "bos": -0.010011550559139526,
+          "min": -0.010011550559139526,
+          "max": -0.004756591606708359
+        },
+        {
+          "tus": "K32",
+          "bos": 0.05317024874927144,
+          "min": 0.02681494033175877,
+          "max": 0.05317024874927144
+        },
+        {
+          "tus": "K33",
+          "bos": 0.039764932831185096,
+          "min": 0.0188015321049589,
+          "max": 0.039764932831185096
+        }
+      ]
+    },
+    {
+      "tus": "K23",
+      "komsu_sayisi": 8,
+      "bos_tek_mT": 3.03828449020212,
+      "bos_komsulu_mT": 2.8249417075072096,
+      "bos_komsulu_ust_mT": 3.0581806195463557,
+      "tetik_tek_tip_mm": 1.0886906595892236,
+      "tetik_komsulu_tip_mm": 1.218816813818124,
+      "tetik_en_gec_mm": 1.7439183222316335,
+      "tetik_en_erken_mm": 0.6003787211407965,
+      "birakma_tek_tip_mm": 0.46901688977412254,
+      "birakma_komsulu_tip_mm": 0.6282221875232049,
+      "birakma_en_erken_mm": 0.5086872077423836,
+      "birakma_en_gec_mm": 0.6690793597761424,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 2.9107863288301727,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K12",
+          "bos": -0.11372991312313965,
+          "min": -0.11372991312313965,
+          "max": -0.05740221139261993
+        },
+        {
+          "tus": "K13",
+          "bos": -0.2348254285799982,
+          "min": -0.2348254285799982,
+          "max": -0.1489808072570349
+        },
+        {
+          "tus": "K14",
+          "bos": 0.046509831464691384,
+          "min": 0.023197616344286107,
+          "max": 0.046509831464691384
+        },
+        {
+          "tus": "K22",
+          "bos": -0.18928860117386584,
+          "min": -0.18928860117386584,
+          "max": -0.10347697114063402
+        },
+        {
+          "tus": "K24",
+          "bos": 0.1950676976960846,
+          "min": 0.10395994414559005,
+          "max": 0.1950676976960846
+        },
+        {
+          "tus": "K32",
+          "bos": -0.010011550559139526,
+          "min": -0.010011550559139526,
+          "max": -0.004756591606708359
+        },
+        {
+          "tus": "K33",
+          "bos": 0.05317024874927144,
+          "min": 0.02681494033175877,
+          "max": 0.05317024874927144
+        },
+        {
+          "tus": "K34",
+          "bos": 0.039764932831185096,
+          "min": 0.0188015321049589,
+          "max": 0.039764932831185096
+        }
+      ]
+    },
+    {
+      "tus": "K24",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 3.03828449020212,
+      "bos_komsulu_mT": 2.5435992455152485,
+      "bos_komsulu_ust_mT": 2.7768381575543946,
+      "tetik_tek_tip_mm": 1.0886906595892236,
+      "tetik_komsulu_tip_mm": 1.3829143703629445,
+      "tetik_en_gec_mm": 1.8188879091421135,
+      "tetik_en_erken_mm": 0.7995356631665238,
+      "birakma_tek_tip_mm": 0.46901688977412254,
+      "birakma_komsulu_tip_mm": 0.8255448397269103,
+      "birakma_en_erken_mm": 0.6170626101367696,
+      "birakma_en_gec_mm": 0.8637524849341389,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.6294438668382116,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K13",
+          "bos": -0.11372991312313965,
+          "min": -0.11372991312313965,
+          "max": -0.05740221139261993
+        },
+        {
+          "tus": "K14",
+          "bos": -0.2348254285799982,
+          "min": -0.2348254285799982,
+          "max": -0.1489808072570349
+        },
+        {
+          "tus": "K23",
+          "bos": -0.18928860117386584,
+          "min": -0.18928860117386584,
+          "max": -0.10347697114063402
+        },
+        {
+          "tus": "K33",
+          "bos": -0.010011550559139526,
+          "min": -0.010011550559139526,
+          "max": -0.004756591606708359
+        },
+        {
+          "tus": "K34",
+          "bos": 0.05317024874927144,
+          "min": 0.02681494033175877,
+          "max": 0.05317024874927144
+        }
+      ]
+    },
+    {
+      "tus": "K31",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 2.8866560952813245,
+      "bos_komsulu_mT": 2.4547626670594394,
+      "bos_komsulu_ust_mT": 2.662794142867821,
+      "tetik_tek_tip_mm": 1.2273290867151543,
+      "tetik_komsulu_tip_mm": 1.4863395166561686,
+      "tetik_en_gec_mm": 1.9246454391630603,
+      "tetik_en_erken_mm": 0.9122891847410566,
+      "birakma_tek_tip_mm": 0.6082484163358333,
+      "birakma_komsulu_tip_mm": 0.9212189898056572,
+      "birakma_en_erken_mm": 0.7030723042093311,
+      "birakma_en_gec_mm": 0.9770319219050221,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.567119077526033,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K21",
+          "bos": -0.0789528417414779,
+          "min": -0.0789528417414779,
+          "max": -0.04950707030060798
+        },
+        {
+          "tus": "K22",
+          "bos": -0.11265223584695984,
+          "min": -0.11265223584695984,
+          "max": -0.05724110042513284
+        },
+        {
+          "tus": "K32",
+          "bos": -0.2542369563932455,
+          "min": -0.2542369563932455,
+          "max": -0.14188054592665197
+        },
+        {
+          "tus": "K41",
+          "bos": 0.03464216011562534,
+          "min": 0.017509048490420825,
+          "max": 0.03464216011562534
+        },
+        {
+          "tus": "K42",
+          "bos": -0.02069355435582724,
+          "min": -0.02069355435582724,
+          "max": -0.009875395876735867
+        }
+      ]
+    },
+    {
+      "tus": "K32",
+      "komsu_sayisi": 8,
+      "bos_tek_mT": 2.8866560952813245,
+      "bos_komsulu_mT": 2.724002057115452,
+      "bos_komsulu_ust_mT": 2.932033532923834,
+      "tetik_tek_tip_mm": 1.2273290867151543,
+      "tetik_komsulu_tip_mm": 1.327191722706099,
+      "tetik_en_gec_mm": 1.8525337729246978,
+      "tetik_en_erken_mm": 0.7205634504300067,
+      "birakma_tek_tip_mm": 0.6082484163358333,
+      "birakma_komsulu_tip_mm": 0.7301059189174299,
+      "birakma_en_erken_mm": 0.5991462661337905,
+      "birakma_en_gec_mm": 0.789564159858016,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.8363584675820457,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K21",
+          "bos": 0.05863722038762954,
+          "min": 0.028995498656951633,
+          "max": 0.05863722038762954
+        },
+        {
+          "tus": "K22",
+          "bos": -0.0789528417414779,
+          "min": -0.0789528417414779,
+          "max": -0.04950707030060798
+        },
+        {
+          "tus": "K23",
+          "bos": -0.11265223584695984,
+          "min": -0.11265223584695984,
+          "max": -0.05724110042513284
+        },
+        {
+          "tus": "K31",
+          "bos": 0.1765457925120299,
+          "min": 0.09277028540596231,
+          "max": 0.1765457925120299
+        },
+        {
+          "tus": "K33",
+          "bos": -0.2542369563932455,
+          "min": -0.2542369563932455,
+          "max": -0.14188054592665197
+        },
+        {
+          "tus": "K41",
+          "bos": 0.03405637715635323,
+          "min": 0.016066444346034377,
+          "max": 0.03405637715635323
+        },
+        {
+          "tus": "K42",
+          "bos": 0.03464216011562534,
+          "min": 0.017509048490420825,
+          "max": 0.03464216011562534
+        },
+        {
+          "tus": "K43",
+          "bos": -0.02069355435582724,
+          "min": -0.02069355435582724,
+          "max": -0.009875395876735867
+        }
+      ]
+    },
+    {
+      "tus": "K33",
+      "komsu_sayisi": 8,
+      "bos_tek_mT": 2.8866560952813245,
+      "bos_komsulu_mT": 2.724002057115452,
+      "bos_komsulu_ust_mT": 2.932033532923834,
+      "tetik_tek_tip_mm": 1.2273290867151543,
+      "tetik_komsulu_tip_mm": 1.327191722706099,
+      "tetik_en_gec_mm": 1.8525337729246978,
+      "tetik_en_erken_mm": 0.7205634504300067,
+      "birakma_tek_tip_mm": 0.6082484163358333,
+      "birakma_komsulu_tip_mm": 0.7301059189174299,
+      "birakma_en_erken_mm": 0.5991462661337905,
+      "birakma_en_gec_mm": 0.789564159858016,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.8363584675820457,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K22",
+          "bos": 0.05863722038762954,
+          "min": 0.028995498656951633,
+          "max": 0.05863722038762954
+        },
+        {
+          "tus": "K23",
+          "bos": -0.0789528417414779,
+          "min": -0.0789528417414779,
+          "max": -0.04950707030060798
+        },
+        {
+          "tus": "K24",
+          "bos": -0.11265223584695984,
+          "min": -0.11265223584695984,
+          "max": -0.05724110042513284
+        },
+        {
+          "tus": "K32",
+          "bos": 0.1765457925120299,
+          "min": 0.09277028540596231,
+          "max": 0.1765457925120299
+        },
+        {
+          "tus": "K34",
+          "bos": -0.2542369563932455,
+          "min": -0.2542369563932455,
+          "max": -0.14188054592665197
+        },
+        {
+          "tus": "K42",
+          "bos": 0.03405637715635323,
+          "min": 0.016066444346034377,
+          "max": 0.03405637715635323
+        },
+        {
+          "tus": "K43",
+          "bos": 0.03464216011562534,
+          "min": 0.017509048490420825,
+          "max": 0.03464216011562534
+        },
+        {
+          "tus": "K44",
+          "bos": -0.02069355435582724,
+          "min": -0.02069355435582724,
+          "max": -0.009875395876735867
+        }
+      ]
+    },
+    {
+      "tus": "K34",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 2.8866560952813245,
+      "bos_komsulu_mT": 3.1115848037114846,
+      "bos_komsulu_ust_mT": 3.1410305751523544,
+      "tetik_tek_tip_mm": 1.2273290867151543,
+      "tetik_komsulu_tip_mm": 1.0839704617344401,
+      "tetik_en_gec_mm": 1.6431328517385961,
+      "tetik_en_erken_mm": 0.5624909780194909,
+      "birakma_tek_tip_mm": 0.6082484163358333,
+      "birakma_komsulu_tip_mm": 0.4305774968085593,
+      "birakma_en_erken_mm": 0.28445568681537453,
+      "birakma_en_gec_mm": 0.6353496304423836,
+      "takili_bos_min": true,
+      "takili_bos_min_artmis_alan": true,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": true,
+      "tek_komsu_en_yuksek_mT": 3.1410305751523544,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K23",
+          "bos": 0.05863722038762954,
+          "min": 0.028995498656951633,
+          "max": 0.05863722038762954
+        },
+        {
+          "tus": "K24",
+          "bos": -0.0789528417414779,
+          "min": -0.0789528417414779,
+          "max": -0.04950707030060798
+        },
+        {
+          "tus": "K33",
+          "bos": 0.1765457925120299,
+          "min": 0.09277028540596231,
+          "max": 0.1765457925120299
+        },
+        {
+          "tus": "K43",
+          "bos": 0.03405637715635323,
+          "min": 0.016066444346034377,
+          "max": 0.03405637715635323
+        },
+        {
+          "tus": "K44",
+          "bos": 0.03464216011562534,
+          "min": 0.017509048490420825,
+          "max": 0.03464216011562534
+        }
+      ]
+    },
+    {
+      "tus": "K41",
+      "komsu_sayisi": 3,
+      "bos_tek_mT": 2.2361778479550942,
+      "bos_komsulu_mT": 2.489118416776096,
+      "bos_komsulu_ust_mT": 2.489118416776096,
+      "tetik_tek_tip_mm": 1.66439807142589,
+      "tetik_komsulu_tip_mm": 1.535384550374471,
+      "tetik_en_gec_mm": 1.9387698332908159,
+      "tetik_en_erken_mm": 1.1210368341397998,
+      "birakma_tek_tip_mm": 1.1586176672596669,
+      "birakma_komsulu_tip_mm": 0.9886070397403215,
+      "birakma_en_erken_mm": 0.8005217052261328,
+      "birakma_en_gec_mm": 1.182284330547305,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.489118416776096,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K31",
+          "bos": 0.16533047928020372,
+          "min": 0.1220375698767096,
+          "max": 0.16533047928020372
+        },
+        {
+          "tus": "K32",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K42",
+          "bos": 0.03938186700280466,
+          "min": 0.031125417179503814,
+          "max": 0.03938186700280466
+        }
+      ]
+    },
+    {
+      "tus": "K42",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 2.2361778479550942,
+      "bos_komsulu_mT": 2.5767285063168934,
+      "bos_komsulu_ust_mT": 2.5767285063168934,
+      "tetik_tek_tip_mm": 1.66439807142589,
+      "tetik_komsulu_tip_mm": 1.488555060525006,
+      "tetik_en_gec_mm": 1.9117101915428587,
+      "tetik_en_erken_mm": 1.0626562442731433,
+      "birakma_tek_tip_mm": 1.1586176672596669,
+      "birakma_komsulu_tip_mm": 0.9261149522326342,
+      "birakma_en_erken_mm": 0.7510312034877398,
+      "birakma_en_gec_mm": 1.1257969457843342,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.5767285063168934,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K31",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K32",
+          "bos": 0.16533047928020372,
+          "min": 0.1220375698767096,
+          "max": 0.16533047928020372
+        },
+        {
+          "tus": "K33",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K41",
+          "bos": 0.039381867002804695,
+          "min": 0.031125417179503838,
+          "max": 0.039381867002804695
+        },
+        {
+          "tus": "K43",
+          "bos": 0.03938186700280466,
+          "min": 0.031125417179503814,
+          "max": 0.03938186700280466
+        }
+      ]
+    },
+    {
+      "tus": "K43",
+      "komsu_sayisi": 5,
+      "bos_tek_mT": 2.2361778479550942,
+      "bos_komsulu_mT": 2.5767285063168934,
+      "bos_komsulu_ust_mT": 2.5767285063168934,
+      "tetik_tek_tip_mm": 1.66439807142589,
+      "tetik_komsulu_tip_mm": 1.488555060525006,
+      "tetik_en_gec_mm": 1.9117101915428587,
+      "tetik_en_erken_mm": 1.0626562442731433,
+      "birakma_tek_tip_mm": 1.1586176672596669,
+      "birakma_komsulu_tip_mm": 0.9261149522326342,
+      "birakma_en_erken_mm": 0.7510312034877398,
+      "birakma_en_gec_mm": 1.1257969457843342,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.5767285063168934,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K32",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K33",
+          "bos": 0.16533047928020372,
+          "min": 0.1220375698767096,
+          "max": 0.16533047928020372
+        },
+        {
+          "tus": "K34",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K42",
+          "bos": 0.039381867002804695,
+          "min": 0.031125417179503838,
+          "max": 0.039381867002804695
+        },
+        {
+          "tus": "K44",
+          "bos": 0.03938186700280466,
+          "min": 0.031125417179503814,
+          "max": 0.03938186700280466
+        }
+      ]
+    },
+    {
+      "tus": "K44",
+      "komsu_sayisi": 3,
+      "bos_tek_mT": 2.2361778479550942,
+      "bos_komsulu_mT": 2.489118416776096,
+      "bos_komsulu_ust_mT": 2.489118416776096,
+      "tetik_tek_tip_mm": 1.66439807142589,
+      "tetik_komsulu_tip_mm": 1.535384550374471,
+      "tetik_en_gec_mm": 1.9387698332908159,
+      "tetik_en_erken_mm": 1.1210368341397998,
+      "birakma_tek_tip_mm": 1.1586176672596669,
+      "birakma_komsulu_tip_mm": 0.988607039740321,
+      "birakma_en_erken_mm": 0.8005217052261328,
+      "birakma_en_gec_mm": 1.182284330547305,
+      "takili_bos_min": false,
+      "takili_bos_min_artmis_alan": false,
+      "takili_bos_tip": false,
+      "takili_komsu_hareket_min": false,
+      "tek_komsu_en_yuksek_mT": 2.489118416776096,
+      "yanlis_tetik_tip": false,
+      "yanlis_tetik_en_kotu": false,
+      "komsular": [
+        {
+          "tus": "K33",
+          "bos": 0.04822822253799296,
+          "min": 0.03212624699492302,
+          "max": 0.04822822253799296
+        },
+        {
+          "tus": "K34",
+          "bos": 0.16533047928020372,
+          "min": 0.1220375698767096,
+          "max": 0.16533047928020372
+        },
+        {
+          "tus": "K43",
+          "bos": 0.039381867002804695,
+          "min": 0.031125417179503838,
+          "max": 0.039381867002804695
+        }
+      ]
+    }
+  ]
+}

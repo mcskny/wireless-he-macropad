@@ -1,0 +1,12 @@
+(version 1)
+(rule "CH585 QFN cikis"
+  (condition "A.intersectsCourtyard('U1') || B.intersectsCourtyard('U1')")
+  (constraint clearance (min 0.1mm))
+  (constraint track_width (min 0.1mm) (opt 0.12mm)))
+(rule "CH585 QFN cikis dongle"
+  (condition "A.intersectsCourtyard('U40') || B.intersectsCourtyard('U40')")
+  (constraint clearance (min 0.1mm))
+  (constraint track_width (min 0.1mm) (opt 0.12mm)))
+(rule "Dongle anten kenar"
+  (condition "A.memberOfFootprint('AE10')")
+  (constraint edge_clearance (min 0.3mm)))
