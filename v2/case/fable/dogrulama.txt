@@ -1,0 +1,41 @@
+== 1) Kasa parçaları ↔ yasak hacimler (hedef 0 mm³)
+== 2) Encoder + düğme + pil
+== 3) Anten bölgesi (x 46–65, y 89–100,2): metal
+  antene en yakın metal: dugme_Ada5527 2.80 mm (xy)
+== 4) Düğme – çukur
+== 5) LED kanalları
+== 7) Kalınlık
+== ÖZET: 512 çift denetlendi, çarpışan 0
+  anten_en_yakin_metal_mm: [2.8, 'dugme_Ada5527']
+  anten_ustu_plastik_mm: 1.6
+  anten_alti_taban_mm: 1.6
+  kasa_ust_yuzu_Z: 12.8
+  dugme_ustu_kasa_ustunden_mm: 7.0
+  dugme_cukur_icindeki_yukseklik_mm: 5.5
+  dugme_cukur_radyal_bosluk_mm: [1.0, 86.05]
+  cukur_capi_mm: 22.0
+  dugme_alti_cukur_tabani_bosluk_mm: 0.999
+  dugme_basili_bosluk_mm: 0.499
+  somun_ustu_etek_tavani_mm: 1.5
+  bogaz_ustu_etek_tavani_mm: 1.0
+  mil_ustu_Z: 16.3
+  dugme_delik_tabani_Z: 16.3
+  bogaz_panel_somun_dis_payi_mm: 0.5
+  led: {'D8': {'dogrudan_gorunen_yarik_orani': 1.0, 'led_uzeri_ilk_engel_Z': None, 'pencere_yarik_perdesi_mm': {'yuzeyden_0_2_altta': 1.784, 'yuzeyden_1_0_altta': 1.884}, 'perde_tabani_kart_ustu_mm': {-1.3: 0.94, 1.3: 0.3}}, 'D9': {'dogrudan_gorunen_yarik_orani': 1.0, 'led_uzeri_ilk_engel_Z': None, 'pencere_yarik_perdesi_mm': {'yuzeyden_0_2_altta': 1.784, 'yuzeyden_1_0_altta': 1.884}, 'perde_tabani_kart_ustu_mm': {-1.3: 0.94, 1.3: 1.5}}, 'D10': {'dogrudan_gorunen_yarik_orani': 1.0, 'led_uzeri_ilk_engel_Z': None, 'pencere_yarik_perdesi_mm': {'yuzeyden_0_2_altta': 1.784, 'yuzeyden_1_0_altta': 1.884}, 'perde_tabani_kart_ustu_mm': {-1.3: 0.3, 1.3: 0.3}}, 'D11': {'dogrudan_gorunen_yarik_orani': 1.0, 'led_uzeri_ilk_engel_Z': None, 'pencere_yarik_perdesi_mm': {'yuzeyden_0_2_altta': 1.784, 'yuzeyden_1_0_altta': 1.884}, 'perde_tabani_kart_ustu_mm': {-1.3: 0.3, 1.3: 0.94}}}
+  led_kanal_arasi_min_perde_mm: 3.17
+  led_yarik_arasi_perde_mm: 3.57
+  Reset_SW3_ustu_kapali: {'plaka': True, 'ust_kapak': True}
+  Boot_SW1_ustu_kapali: {'plaka': False, 'ust_kapak': True}
+  kalınlık ust_dis_duvar: {'min': 2.05, 'min_konum': (1.0, 107.0, 7.0), 'p5': 2.09, 'medyan': 2.59, 'n': 40}
+  kalınlık alt_dis_duvar: {'min': 2.0, 'min_konum': (44.5, -5.2, -3.8), 'p5': 2.39, 'medyan': 2.92, 'n': 43}
+  kalınlık alt_taban: {'min': 1.6, 'min_konum': (7.6, 1.4, -10.6), 'p5': 1.6, 'medyan': 1.6, 'n': 158}
+  kalınlık ust_tabla: {'min': 0.8, 'min_konum': (24.3, 83.8), 'p5': 1.6, 'medyan': 2.0, 'n': 773}
+  kalınlık alt_taban_izgara: {'min': 1.6, 'min_konum': (10.3, 3.8), 'p5': 1.8, 'medyan': 2.2, 'n': 2397}
+  kalınlık cukur_tabani: {'min': 3.0, 'min_konum': (67.4, 90.2, 6.3), 'p5': 3.0, 'medyan': 3.0, 'n': 24}
+  manifold ust_kapak: {'tris': 2776, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 25012.43}
+  manifold alt_kapak: {'tris': 3386, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 44495.07}
+  manifold switch_plate: {'tris': 359, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 4270.4}
+  manifold led_tipa_D10: {'tris': 92, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 5.94}
+  manifold led_tipa_D11: {'tris': 92, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 5.94}
+  manifold led_tipa_D8: {'tris': 92, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 5.94}
+  manifold led_tipa_D9: {'tris': 92, 'nonmanifold_edges': 0, 'nonmanifold_verts': 0, 'boundary_edges': 0, 'volume_mm3': 5.94}

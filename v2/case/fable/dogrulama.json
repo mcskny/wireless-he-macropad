@@ -1,0 +1,3281 @@
+{
+ "carpisma": [
+  {
+   "a": "ust_kapak",
+   "b": "MX10_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX11_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX12_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX1_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX3_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX4_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX5_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX6_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX7_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX8_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "MX9_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "SW2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "USB_C_fis",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "kart",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "kart+0.15 (yan boşluk)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:13].006 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:13].007 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:25].001 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:31] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:33] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:38] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:3].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:3].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].009 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].010 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].011 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].012 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].013 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].014 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].015 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].016 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].017 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].018 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].022 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].023 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].024 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].025 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].026 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].027 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].028 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].029 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].030 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].033 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].034 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].035 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].036 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].037 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].038 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].039 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].040 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].017 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].018 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].022 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].023 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].024 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].025 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].026 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].027 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].028 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].029 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].030 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].033 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].034 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].035 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].036 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].037 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen NAUO1 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen J1_zarf +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen SW2_pin_merkez_cikintisi_zarf +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_bilesen J4_govde+pin(alttan) +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:11] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:15] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:17] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:19] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:19].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:21] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:23] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:25] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:27] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:27].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:29] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].017 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].018 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].019 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].020 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].021 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].022 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].023 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].024 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].025 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].026 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].027 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].028 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].029 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].030 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].017 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].018 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "ust_bilesen J4_ust_pin_uclari +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX10",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX11",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX12",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX3",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX4",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX6",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX8",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_MX9",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_alt_SW2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX10",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX11",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX12",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX3",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX4",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX6",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX8",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_MX9",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "sw_ust_SW2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "plaka",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX10_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX11_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX12_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX1_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX3_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX4_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX5_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX6_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX7_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX8_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "MX9_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "SW2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "USB_C_fis",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "kart",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "kart+0.15 (yan boşluk)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:13].006 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:13].007 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:25].001 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:31] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:33] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:38] +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:3].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:3].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].009 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].010 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].011 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].012 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].013 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].014 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].015 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].016 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].017 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].018 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].022 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].023 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].024 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].025 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].026 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].027 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].028 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].029 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].030 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].033 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].034 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].035 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].036 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].037 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].038 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].039 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:5].040 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:7].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].017 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].018 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].019 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].020 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].021 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].022 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].023 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].024 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].025 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].026 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].027 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].028 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].029 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].030 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].031 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].032 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].033 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].034 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].035 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].036 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen =>[0:1:1:9].037 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen NAUO1 +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen J1_zarf +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen SW2_pin_merkez_cikintisi_zarf +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "alt_bilesen J4_govde+pin(alttan) +0.5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:11] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:13].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:15] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:17] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:19] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:19].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:21] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:21].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:23] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:25] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:27] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:27].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:29] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].017 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].018 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].019 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].020 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].021 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].022 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].023 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].024 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].025 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].026 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].027 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].028 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].029 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:3].030 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:5].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].017 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:7].018 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9] +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].001 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].002 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].003 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].004 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].005 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].006 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].007 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].008 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].009 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].010 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].011 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].012 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].013 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].014 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].015 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen =>[0:1:1:9].016 +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "ust_bilesen J4_ust_pin_uclari +0.45",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX10",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX11",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX12",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX3",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX4",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX6",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX8",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_MX9",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_alt_SW2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX10",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX11",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX12",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX3",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX4",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX5",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX6",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX8",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_MX9",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "sw_ust_SW2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "plaka",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "alt_kapak",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_govde",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_govde",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_govde",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_govde",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_pin_2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_pin_2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_pin_2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_pin_2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_sw_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_sw_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_sw_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_sw_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_sw_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_sw_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_sw_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_sw_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_bogaz_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_bogaz_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_bogaz_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_bogaz_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_mil_kesik_L14.0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_mil_kesik_L14.0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_mil_kesik_L14.0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_mil_kesik_L14.0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_pul",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_pul",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_pul",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_pul",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "enc_somun_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "enc_somun_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "enc_somun_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "enc_somun_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "dugme_Ada5527",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "dugme_Ada5527",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "dugme_Ada5527",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "dugme_Ada5527",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "alt_kapak",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "kart",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_govde",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_pin_0",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_pin_1",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_pin_2",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_sw_pin_0",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_sw_pin_1",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_bogaz_M7",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_mil_kesik_L14.0",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_pul",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "enc_somun_M7",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "dugme_Ada5527",
+   "b": "pil_18650_L69_korumali(en kotu)",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "led_tipa_D10",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "led_tipa_D11",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "led_tipa_D8",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "ust_kapak",
+   "b": "led_tipa_D9",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX10_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX11_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX12_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX1_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX3_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX4_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX5_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX6_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX7_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX8_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "MX9_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "SW2_kapak_pay",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "plaka",
+   "b": "kart",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "switch_plate",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_govde",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_pin_2",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_sw_pin_0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_sw_pin_1",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_bogaz_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_mil_kesik_L14.0",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_pul",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "enc_somun_M7",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "dugme_Ada5527",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "insert_A",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "insert_B",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "insert_C",
+   "hacim_mm3": 0.0,
+   "ok": true
+  },
+  {
+   "a": "anten_bolgesi",
+   "b": "insert_D",
+   "hacim_mm3": 0.0,
+   "ok": true
+  }
+ ],
+ "olcum": {
+  "anten_en_yakin_metal_mm": [
+   2.8,
+   "dugme_Ada5527"
+  ],
+  "anten_ustu_plastik_mm": 1.6,
+  "anten_alti_taban_mm": 1.6,
+  "kasa_ust_yuzu_Z": 12.8,
+  "dugme_ustu_kasa_ustunden_mm": 7.0,
+  "dugme_cukur_icindeki_yukseklik_mm": 5.5,
+  "dugme_cukur_radyal_bosluk_mm": [
+   1.0,
+   86.05
+  ],
+  "cukur_capi_mm": 22.0,
+  "dugme_alti_cukur_tabani_bosluk_mm": 0.999,
+  "dugme_basili_bosluk_mm": 0.499,
+  "somun_ustu_etek_tavani_mm": 1.5,
+  "bogaz_ustu_etek_tavani_mm": 1.0,
+  "mil_ustu_Z": 16.3,
+  "dugme_delik_tabani_Z": 16.3,
+  "bogaz_panel_somun_dis_payi_mm": 0.5,
+  "led": {
+   "D8": {
+    "dogrudan_gorunen_yarik_orani": 1.0,
+    "led_uzeri_ilk_engel_Z": null,
+    "pencere_yarik_perdesi_mm": {
+     "yuzeyden_0_2_altta": 1.784,
+     "yuzeyden_1_0_altta": 1.884
+    },
+    "perde_tabani_kart_ustu_mm": {
+     "-1.3": 0.94,
+     "1.3": 0.3
+    }
+   },
+   "D9": {
+    "dogrudan_gorunen_yarik_orani": 1.0,
+    "led_uzeri_ilk_engel_Z": null,
+    "pencere_yarik_perdesi_mm": {
+     "yuzeyden_0_2_altta": 1.784,
+     "yuzeyden_1_0_altta": 1.884
+    },
+    "perde_tabani_kart_ustu_mm": {
+     "-1.3": 0.94,
+     "1.3": 1.5
+    }
+   },
+   "D10": {
+    "dogrudan_gorunen_yarik_orani": 1.0,
+    "led_uzeri_ilk_engel_Z": null,
+    "pencere_yarik_perdesi_mm": {
+     "yuzeyden_0_2_altta": 1.784,
+     "yuzeyden_1_0_altta": 1.884
+    },
+    "perde_tabani_kart_ustu_mm": {
+     "-1.3": 0.3,
+     "1.3": 0.3
+    }
+   },
+   "D11": {
+    "dogrudan_gorunen_yarik_orani": 1.0,
+    "led_uzeri_ilk_engel_Z": null,
+    "pencere_yarik_perdesi_mm": {
+     "yuzeyden_0_2_altta": 1.784,
+     "yuzeyden_1_0_altta": 1.884
+    },
+    "perde_tabani_kart_ustu_mm": {
+     "-1.3": 0.3,
+     "1.3": 0.94
+    }
+   }
+  },
+  "led_kanal_arasi_min_perde_mm": 3.17,
+  "led_yarik_arasi_perde_mm": 3.57,
+  "Reset_SW3_ustu_kapali": {
+   "plaka": true,
+   "ust_kapak": true
+  },
+  "Boot_SW1_ustu_kapali": {
+   "plaka": false,
+   "ust_kapak": true
+  }
+ },
+ "manifold": {
+  "ust_kapak": {
+   "tris": 2776,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 25012.43
+  },
+  "alt_kapak": {
+   "tris": 3386,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 44495.07
+  },
+  "switch_plate": {
+   "tris": 359,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 4270.4
+  },
+  "led_tipa_D10": {
+   "tris": 92,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 5.94
+  },
+  "led_tipa_D11": {
+   "tris": 92,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 5.94
+  },
+  "led_tipa_D8": {
+   "tris": 92,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 5.94
+  },
+  "led_tipa_D9": {
+   "tris": 92,
+   "nonmanifold_edges": 0,
+   "nonmanifold_verts": 0,
+   "boundary_edges": 0,
+   "volume_mm3": 5.94
+  }
+ },
+ "kalinlik": {
+  "ust_dis_duvar": {
+   "min": 2.05,
+   "min_konum": [
+    1.0,
+    107.0,
+    7.0
+   ],
+   "p5": 2.09,
+   "medyan": 2.59,
+   "n": 40
+  },
+  "alt_dis_duvar": {
+   "min": 2.0,
+   "min_konum": [
+    44.5,
+    -5.2,
+    -3.8
+   ],
+   "p5": 2.39,
+   "medyan": 2.92,
+   "n": 43
+  },
+  "alt_taban": {
+   "min": 1.6,
+   "min_konum": [
+    7.6,
+    1.4,
+    -10.6
+   ],
+   "p5": 1.6,
+   "medyan": 1.6,
+   "n": 158
+  },
+  "ust_tabla": {
+   "min": 0.8,
+   "min_konum": [
+    24.3,
+    83.8
+   ],
+   "p5": 1.6,
+   "medyan": 2.0,
+   "n": 773
+  },
+  "alt_taban_izgara": {
+   "min": 1.6,
+   "min_konum": [
+    10.3,
+    3.8
+   ],
+   "p5": 1.8,
+   "medyan": 2.2,
+   "n": 2397
+  },
+  "cukur_tabani": {
+   "min": 3.0,
+   "min_konum": [
+    67.4,
+    90.2,
+    6.3
+   ],
+   "p5": 3.0,
+   "medyan": 3.0,
+   "n": 24
+  }
+ },
+ "uyari": [],
+ "ozet": {
+  "carpisma_cifti": 512,
+  "carpisan": 0
+ }
+}

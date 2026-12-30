@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macropad v2 · Kart simülatörü</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header class="mast"><div class="identity"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>Macropad <em>v2</em></b><span class="divider"></span><span>Kart simülatörü</span></div><div class="mast-tools"><a href="/studio/lab.html">Kart atölyesi ↗</a><a href="/studio/">Wireless HE Studio ↗</a><span id="connection" role="status">Bağlanıyor…</span></div></header>
+<main>
+<section class="workspace" aria-label="3D kart">
+ <div class="sectionhead"><div><p class="eyebrow">CH585M &nbsp;/&nbsp; HALL EFFECT</p><h1>Klavye kartı <small class="port" id="revision" hidden></small></h1></div>
+ <label class="detail"><input id="detail" type="checkbox" disabled> Ayrıntılı (izler)</label></div>
+ <div id="viewport"><img id="preview" src="./model/kart_ust.png" alt="KiCad üstten kart görüntüsü">
+ <div id="canvas-host"></div>
+ <div class="stagebar"><nav id="views" aria-label="Kamera"><button data-view="orbit" aria-pressed="true">Perspektif</button><button data-view="top">Üst</button><button data-view="bottom">Alt</button><button data-view="side">Yan</button></nav>
+ <div class="part-toggles"><label><input type="checkbox" id="case" checked> Kasa</label><label><input type="checkbox" id="switches" checked> Switchler</label><label><input type="checkbox" id="caps" checked> Kapaklar</label><label title="Seçili KTM yüksekliğindeki manyetik eş alan çizgileri"><input type="checkbox" id="field"> Manyetik alan</label></div></div>
+ <span id="model-state" role="status">3D model yükleniyor…</span>
+ <div id="part-label" hidden></div>
+ <div id="field-info" hidden></div>
+ </div>
+ <div class="viewfoot"><span>Sürükleyerek döndür · Tuş üzerinde tekerlekle yol ayarla</span><span class="legend"><i></i> KTM tetik</span></div>
+ <section class="signals ktm-panel" aria-labelledby="ktm-heading"><div class="subhead"><h2 id="ktm-heading">KTM olay geçmişi</h2><span>Son 64 geçiş</span></div>
+ <div class="ktm-log"><table><thead><tr><th>Kart zamanı</th><th>Tuş · sensör</th><th>Geçiş</th><th>Tuş yolu</th><th>Model eşiği</th></tr></thead><tbody id="ktm-events"></tbody></table></div>
+ <p class="muted" id="ktm-empty">Bir tuşa basıp bıraktığında geçişler burada görünür.</p></section>
+ <section class="signals"><div class="subhead"><h2>Kart sinyalleri</h2><span id="clock">— s</span></div>
+ <div class="signalrow"><span>Katman LED’leri</span><div id="leds" aria-label="D8–D11 pin seviyeleri"></div></div>
+ <div class="signalrow"><span>SK6812</span><div id="pixels" aria-label="NEO1–12 renkleri"></div></div>
+ <dl class="kv"><dt>Katman</dt><dd id="active-layer">—</dd><dt>Güç modu</dt><dd id="power">—</dd><dt>Taşıyıcı gözlemi</dt><dd id="transport">—</dd></dl>
+ <p class="muted" id="rgb-note">RGB akışı bekleniyor.</p></section>
+</section>
+<aside>
+<section><div class="subhead"><h2>Gerçek zaman izleyicisi</h2><span id="rt-now" class="port">—</span></div>
+<div id="rt-history" aria-hidden="true"></div>
+<p id="rt-session" class="muted">Ölçüm bekleniyor.</p>
+<small>Son 60 ölçüm · yaklaşık 1 saniyede bir · 0,98× altı yavaş</small><div class="subhead"><h3>Olay ve hız günlüğü</h3><button id="monitor-clear" class="quiet">Temizle</button></div><p class="muted">Bu sekmedeki komutlar ve kart durum değişiklikleri · son 100 kayıt</p><div id="monitor-log" class="terminal" style="max-height:220px;overflow:auto" aria-live="polite">Kayıt bekleniyor.</div></section>
+<section><div class="subhead"><h2>Bilgisayara giden</h2><span class="port">USB · EP1</span></div>
+ <dl class="kv"><dt>HID tuşları</dt><dd id="hid">—</dd></dl>
+ <div class="terminal" id="text" aria-label="Yazılan metin">—</div>
+ <div class="bottomline"><span>Yazılan metin</span><small>Son 64 karakter</small></div></section>
+<section><div class="subhead"><h2>Kart kontrolleri</h2><button id="reset" class="quiet" data-live disabled>↻ Sıfırla</button></div>
+ <div id="wireless-controls" class="wireless-controls" hidden><div class="line"><span>Bluetooth · <span id="ble-status">—</span></span><button id="ble-toggle" data-live disabled>Bağla</button></div><div class="line"><span>2,4 GHz · <span id="rf-status">—</span></span><button id="rf-toggle" data-live disabled>Bağla</button></div></div>
+ <div id="wireless-link" class="line" hidden><span>Kablosuz bağlantılar</span><a href="http://127.0.0.1:8781/">Kablosuz simülasyonu aç</a></div>
+ <div class="line" id="ktm-profiles" hidden><span>KTM modeli</span><a id="ktm-other"></a></div>
+ <div class="line"><label for="usb">USB bağlantısı</label><label class="switch"><input id="usb" type="checkbox" data-live disabled><span></span></label></div>
+ <div class="line"><label for="battery">Pil gerilimi</label><output id="battery-value" for="battery">— mV</output></div>
+ <input type="range" id="battery" min="2800" max="4300" step="10" value="3700" data-live disabled>
+ <div id="rev22-controls" hidden>
+ <div class="line"><label for="source">USB-C kaynağı</label><select id="source" data-live disabled><option value="410">Varsayılan</option><option value="920">1,5 A</option><option value="1680">3 A</option></select></div>
+ <dl class="kv"><dt>ICHG kademesi</dt><dd id="ichg">—</dd><dt>PA14 · MUX</dt><dd id="mux">—</dd></dl>
+ <p class="muted" id="cc-note"></p></div>
+ <div class="encoderrow"><div><span class="fieldlabel">Enkoder</span><div class="enc-controls"><button id="enc-minus" data-live disabled aria-label="Sola çevir">−</button><button id="dial" title="Sürükle veya tekerlekle çevir; tıklayarak bas" aria-label="Enkoder düğmesi" data-live disabled><i></i></button><button id="enc-plus" data-live disabled aria-label="Sağa çevir">+</button><button id="enc-press" data-live disabled title="Enkoder düğmesini basılı tut">Bas</button></div></div>
+ <div><span class="fieldlabel">Katman</span><button id="layer" data-live disabled>SW2</button></div></div>
+ <div class="rails" id="rails"></div></section>
+<section><div class="subhead"><h2>Tuş yolu</h2><output id="travel-value">— mm</output></div>
+ <div id="keygrid" aria-label="Tuş matrisi"></div>
+ <div class="line selected"><label for="travel" id="key-label">Tuş seçimi</label><span id="ktm-value">KTM —</span></div>
+ <input id="travel" type="range" min="0" max="3.9" step="0.05" value="0" data-live disabled>
+ <p class="muted" id="ktm-thresholds"></p><p class="muted">Sol Shift ile layer tuşunu basılı tutarak diğer tuşlara basabilirsin.</p></section>
+<section><div class="subhead"><h2>Tanılama</h2></div>
+ <dl class="kv"><dt>Oturum ortalaması</dt><dd id="rt-avg">—</dd><dt>Tuş komutu gecikmesi</dt><dd id="lag">—</dd></dl>
+ <details><summary>UART2 çıktısı</summary><pre id="uart">—</pre></details>
+ <p id="warnings" class="muted">Uyarılar bekleniyor.</p></section>
+</aside>
+</main>
+<script>
+function yerelBetik(src) {
+    return new Promise((ok,fail)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=fail;document.head.append(s);});
+}
+if(location.protocol==='file:') {
+    document.getElementById('connection').textContent='Sunucu kapalı';
+    document.getElementById('detail').disabled=true;
+    document.getElementById('rgb-note').textContent='Canlı veri yok.';
+    Promise.all([yerelBetik('./yerel-3d.js'),yerelBetik('./yerel-model.js')]).then(async()=>{
+        const gz=Uint8Array.from(atob(window.kartGzip),c=>c.charCodeAt(0));
+        const bytes=await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+        await MacropadGorunum.initScene(kartVerisi,{legend:['2','1','3','Q','W','E','A','S','D','Z','X','C'],online:()=>false},bytes);
+    }).catch(()=>{document.getElementById('model-state').textContent='3D yüklenemedi · KiCad üst görünüşü';});
+} else {
+    const s=document.createElement('script');s.type='module';s.src='./app.js';document.head.append(s);
+}
+</script>
+</body></html>

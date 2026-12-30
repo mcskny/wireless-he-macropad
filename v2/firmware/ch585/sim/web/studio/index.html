@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wireless HE Studio</title>
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const appearance = localStorage.getItem('studio-appearance');
+      const meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) {
+        meta.content = appearance === 'dark' ? 'dark' : appearance === 'light' ? 'light' : 'light dark';
+      }
+    } catch {}
+  </script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="./css/app.css">
+  <link rel="stylesheet" href="./css/components.css">
+<style>
+      [hidden], [data-el="ble-card"], [data-el="demo-toggle"], [data-el="serial-connect"] {display:none!important}
+      .sim-card{margin:16px clamp(12px,3vw,36px);padding:16px;border:1px solid #879b8d66;border-radius:12px}
+      .sim-controls,.sim-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.sim-head{justify-content:space-between;margin-bottom:14px}.sim-head a{color:inherit}
+      .sim-controls label{display:flex;align-items:center;gap:8px}.sim-card output,.sim-card p,#sim-events{font-variant-numeric:tabular-nums}
+      #sim-events{max-height:160px;overflow:auto;font-size:.85rem}#sim-events div{padding:4px 0}
+    </style></head>
+<body>
+  <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+  <div class="studio-shell" id="studio-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Yan menü">
+      <div class="sidebar-top">
+        <div class="brand">
+          <svg class="brand-logo" viewBox="0 0 1024 1024" width="30" height="30" aria-hidden="true">
+            <g fill="#9baaa4">
+              <rect x="144" y="144" width="224" height="224" rx="42" fill="#a6f0ca"/>
+              <rect x="400" y="144" width="224" height="224" rx="42"/>
+              <rect x="656" y="144" width="224" height="224" rx="42"/>
+              <rect x="144" y="400" width="224" height="224" rx="42"/>
+              <rect x="400" y="400" width="224" height="224" rx="42"/>
+              <rect x="656" y="400" width="224" height="224" rx="42"/>
+              <rect x="144" y="656" width="224" height="224" rx="42"/>
+              <rect x="400" y="656" width="224" height="224" rx="42"/>
+              <rect x="656" y="656" width="224" height="224" rx="42"/>
+            </g>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">WIRELESS HE</span>
+            <span class="brand-sub">MACROPAD STUDIO</span>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="btn btn-ghost sidebar-toggle"
+          id="sidebar-toggle"
+          aria-expanded="false"
+          aria-controls="sidebar-collapsible"
+        >
+          Menü
+        </button>
+      </div>
+
+      <div class="sidebar-collapsible" id="sidebar-collapsible">
+        <nav aria-label="Bölümler">
+          <ul class="nav-list" id="nav-list"></ul>
+        </nav>
+
+        <section class="conn-panel" aria-label="Cihaz bağlantısı">
+          <div class="conn-status-row">
+            <span class="conn-dot" id="conn-dot" aria-hidden="true"></span>
+            <span class="conn-badge" id="conn-badge">CİHAZ BAĞLI DEĞİL</span>
+          </div>
+          <p class="conn-detail" id="conn-detail">Cihaz bağlantısı bekleniyor</p>
+          <p class="conn-note" id="conn-note">Bağlı değilken arayüz yerel taslak ve demo modunda çalışır.</p>
+          <div class="conn-actions" hidden>
+            <button type="button" class="btn btn-secondary" id="btn-connect-serial">
+              <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 3v14"/>
+                <path d="m7 6 3-3 3 3"/>
+                <circle cx="10" cy="17" r="1.5"/>
+                <path d="M10 12 6 9.5V7"/>
+                <path d="M10 10.5 14 8V6"/>
+              </svg>
+              <span>Seri bağlan</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-connect-ble">
+              <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 6 8 8-4 3.5v-15L14 6l-8 8"/>
+              </svg>
+              <span>BLE bağlan</span>
+            </button>
+            <button type="button" class="btn btn-ghost" id="btn-disconnect" hidden>Bağlantıyı kes</button>
+          </div>
+        </section>
+
+        <div class="sidebar-actions">
+          <button type="button" class="btn btn-ghost" id="btn-open-settings">
+            <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="2.6"/>
+              <path d="M10 2.5v2M10 15.5v2M3.5 6.25l1.7 1M14.8 12.75l1.7 1M3.5 13.75l1.7-1M14.8 7.25l1.7-1"/>
+            </svg>
+            <span>Ayarlar…</span>
+          </button>
+          <div class="sidebar-actions-row">
+            <button type="button" class="btn btn-ghost btn-compact" id="btn-export-backup">Yedekle</button>
+            <button type="button" class="btn btn-ghost btn-compact" id="btn-import-backup">Geri yükle</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="detail-pane">
+      <header class="detail-header">
+        <div class="detail-title-group">
+          <span class="eyebrow">WIRELESS HE / SİMÜLATÖR</span>
+          <h1 id="page-title" tabindex="-1">Canlı test</h1>
+          <p class="page-subtitle" id="page-subtitle">12 analog kanal · USB üzerinden gerçek zamanlı izleme</p>
+        </div>
+
+        <div class="detail-actions">
+          <div class="mode-pill" id="mode-pill" data-state="disconnected">
+            <span class="mode-pill-dot" aria-hidden="true"></span>
+            <span id="mode-pill-text">Bağlı değil · Taslak/Demo</span>
+          </div>
+
+          <div class="write-control" hidden>
+            <button type="button" class="btn btn-primary" id="btn-write-hid" disabled>
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 3v10"/>
+                <path d="m6 9 4 4 4-4"/>
+                <path d="M4 16h12"/>
+              </svg>
+              <span>Yazdır</span>
+            </button>
+            <p class="write-status" id="write-status-text">Seçili layer’ın klavye ve medya görevlerini kaydet</p>
+          </div>
+        </div>
+      </header>
+
+      <div id="app-error" class="inline-alert" role="alert" hidden></div>
+      <div id="app-live-region" class="visually-hidden" aria-live="polite"></div>
+
+      <section class="sim-card" aria-label="Canlı kart">
+        <div class="sim-head"><strong>Simülatör girişi</strong><a href="/" target="_blank" rel="noopener">3D kartı aç ↗</a></div>
+        <div class="sim-controls"><label>Tuş <select id="sim-key"></select></label>
+        <label>Tuş yolu <input type="range" id="sim-depth" min="0" max="3.9" value="0" step="0.01" disabled></label>
+        <output id="sim-mm">— mm</output><button id="sim-release" class="btn btn-secondary" disabled>Bırak</button></div>
+        <p id="sim-control-status">Canlı USB bağlantısı bekleniyor…</p>
+        <p id="sim-reading">Kart verisi bekleniyor…</p>
+        <details open><summary>KTM olay geçmişi · son 64 geçiş</summary><div id="sim-events"></div></details>
+      </section>
+      <main id="main-content" class="page-host" tabindex="-1"></main>
+
+      <footer class="detail-footer">
+        <span>Katman ve aydınlatma karta canlı uygulanır. Profil ve Hall düzenlemeleri bu tarayıcıda saklanır.</span>
+      </footer>
+    </div>
+  </div>
+
+  <input type="file" id="backup-file-input" accept=".json,application/json" hidden>
+
+  <dialog id="settings-dialog" class="studio-dialog" aria-labelledby="settings-title">
+    <div class="dialog-header">
+      <h2 id="settings-title">Ayarlar</h2>
+      <button type="button" class="btn btn-ghost btn-compact" id="btn-close-settings" aria-label="Kapat">Kapat</button>
+    </div>
+    <div class="dialog-body">
+      <section class="settings-section">
+        <h3>Görünüm</h3>
+        <div class="setting-row">
+          <label for="pref-appearance">Tema</label>
+          <select id="pref-appearance">
+            <option value="system">Sistemle aynı</option>
+            <option value="light">Açık</option>
+            <option value="dark">Koyu</option>
+          </select>
+        </div>
+        <div class="setting-row">
+          <label for="pref-start-page">Başlangıç sayfası</label>
+          <select id="pref-start-page"></select>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Bluetooth</h3>
+        <div class="setting-row">
+          <label for="ble-slot-1">Sol · cihaz adı</label>
+          <input id="ble-slot-1" type="text" maxlength="40">
+        </div>
+        <div class="setting-row">
+          <label for="ble-slot-2">Orta · cihaz adı</label>
+          <input id="ble-slot-2" type="text" maxlength="40">
+        </div>
+        <div class="setting-row">
+          <label for="ble-slot-3">Sağ · cihaz adı</label>
+          <input id="ble-slot-3" type="text" maxlength="40">
+        </div>
+        <p class="setting-hint">Bu adlar bu tarayıcıda belirlediğin etiketlerdir; cihazlardan otomatik okunmaz.</p>
+        <p class="setting-hint">BLE modunda Layer + KEY 0 bağlantı türünü değiştirir. Layer + alt sıradaki tuşlar üç cihazı seçer.</p>
+        <p class="setting-hint">BLE üzerinden ayar yazımı uyumlu C6 yazılımı gerektirir; canlı sensör grafiği için S3 USB bağlantısı gerekir.</p>
+      </section>
+
+      <section class="settings-section">
+        <h3>Yedekleme ve doğrulama</h3>
+        <div class="dialog-actions-wrap">
+          <button type="button" class="btn btn-secondary" id="dlg-export-backup">Yedeği Dışa Aktar…</button>
+          <button type="button" class="btn btn-secondary" id="dlg-import-backup">Yedeği Geri Yükle…</button>
+          <button type="button" class="btn btn-secondary" id="dlg-export-config">Taslağı JSON olarak dışa aktar…</button>
+          <button type="button" class="btn btn-secondary" id="dlg-validate-config">Yapılandırmayı doğrula</button>
+          <button type="button" class="btn btn-ghost btn-danger-text" id="dlg-reset-config">Varsayılana sıfırla</button>
+        </div>
+        <pre id="validation-output" class="validation-output" hidden></pre>
+      </section>
+
+      <section class="settings-section">
+        <h3>Web ortamı (Windows / Chrome &amp; Edge)</h3>
+        <div class="setting-row">
+          <span>Web Serial API</span>
+          <strong id="env-serial-support">—</strong>
+        </div>
+        <div class="setting-row">
+          <span>Web Bluetooth API</span>
+          <strong id="env-ble-support">—</strong>
+        </div>
+        <p class="setting-hint">Seri ve BLE bağlantıları yalnızca güvenli bağlamda (http://localhost veya https://) ve Chrome/Edge tarayıcılarında çalışır.</p>
+      </section>
+
+      <section class="settings-section">
+        <h3>Masaüstü uygulaması</h3>
+        <div class="dialog-actions-wrap">
+          <button type="button" class="btn btn-secondary" id="dlg-firmware-update">Firmware güncelle (USB / Bootloader)</button>
+          <button type="button" class="btn btn-secondary" id="dlg-desktop-output">Sistem kısayolları ve menü çubuğu</button>
+        </div>
+        <p class="setting-hint">
+          Tarayıcı kısıtına takılan özellikler için masaüstü uygulamasını kullan:
+          <a class="inline-app-link" href="https://whestudio.mlickn.com" target="_blank" rel="noopener noreferrer">whestudio.mlickn.com</a>
+        </p>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="confirm-dialog" class="studio-dialog studio-dialog-compact" aria-labelledby="confirm-title">
+    <div class="dialog-header">
+      <h2 id="confirm-title">Onay</h2>
+    </div>
+    <div class="dialog-body">
+      <p id="confirm-message" class="confirm-message"></p>
+    </div>
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-ghost" id="confirm-cancel">Vazgeç</button>
+      <button type="button" class="btn btn-primary" id="confirm-ok">Onayla</button>
+    </div>
+  </dialog>
+
+  <dialog
+    id="desktop-only-dialog"
+    class="studio-dialog studio-dialog-compact desktop-only-dialog"
+    closedby="any"
+    aria-labelledby="desktop-only-title"
+    aria-describedby="desktop-only-desc"
+  >
+    <div class="dialog-header">
+      <div class="desktop-only-header-title">
+        <span class="desktop-only-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="12" rx="2"/>
+            <path d="M8 20h8M12 16v4"/>
+          </svg>
+        </span>
+        <h2 id="desktop-only-title">Bu özellik uygulamada çalışır</h2>
+      </div>
+      <button type="button" class="btn btn-ghost btn-compact" id="desktop-only-close-top" aria-label="Kapat">Kapat</button>
+    </div>
+    <div class="dialog-body desktop-only-body">
+      <span class="desktop-only-feature" id="desktop-only-feature">Masaüstü özelliği</span>
+      <p id="desktop-only-desc" class="desktop-only-desc"></p>
+      <p id="desktop-only-detail" class="desktop-only-detail"></p>
+      <div class="desktop-only-url-chip">
+        <span class="desktop-only-url-label">Uygulama sayfası</span>
+        <code id="desktop-only-url-text">https://whestudio.mlickn.com</code>
+      </div>
+    </div>
+    <div class="dialog-footer">
+      <button type="button" class="btn btn-ghost" id="desktop-only-cancel">Kapat</button>
+      <a
+        id="desktop-only-link"
+        class="btn btn-primary desktop-only-cta"
+        href="https://whestudio.mlickn.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        autofocus
+      >
+        <span>Uygulamayı yükle</span>
+        <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 4h5v5"/>
+          <path d="M9 11 16 4"/>
+          <path d="M16 12v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3"/>
+        </svg>
+      </a>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

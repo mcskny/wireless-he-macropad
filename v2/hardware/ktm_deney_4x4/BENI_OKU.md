@@ -1,0 +1,11 @@
+# 4×4 KTM yerleşim deney kartı (28–29.11.2026)
+
+Şartname: `SPEC.md`. Model: `model/RAPOR.md` (model, doğrulanmadı). Kart: `kicad/deney4x4.kicad_pro` (84,2 × 110,2 mm, 2 katman).
+- **Sıralar:** S1 ön (−0,8; −4,6) 30° · S2 ön (−0,6; −4,5) 26° · S3 ön (+1,4; −4,3) 166,4° · S4 arka (0; +3,0) radyal (Rev 2.1 referansı). Her tuşta merkezde DRV5055A4.
+- **Durum:** ERC 0; DRC **0 hata / 0 bağlantısız / parity 0** (yalnız serigrafi + kütüphane uyarıları). 1156 iz, 167 via, iki yüz GND. Görüntü: `kart_ust.png`, `kart_alt.png`.
+- **Yeniden üretim (tek komut, ~2 dk):** `rota/hepsi.sh` → park kartı (`arsiv/deney4x4_park.kicad_pcb`) → `sema/yerlesim.py` → DSN → **Freerouting 2.6.0** (`~/araclar/freerouting-2.6.0.jar`, Java 25, 8 iş parçacığı, ~45 s) → `rota/aktar.py` (SES aktarma + Freerouting'in köşe boşluklarını onarma + 0,15 mm altı izleri genişletme + GND döküm) → DRC özeti. Şema değişirse önce `sema/uret_sema.py` + `sema/pcb_uret.py` (yeni park kartı) gerekir.
+- Dikkat: var olan izleri pcbnew Python'dan silmek çöküyor (segfault) → aktarma hep yolsuz kaynaktan. Freerouting 2.1 çok iş parçacıklı modda SES'e eksik bağlantı yazıyor, kullanılmamalı. JLC 2 katman en ince iz/boşluk 0,127 mm; kart kuralı iz ≥ 0,15, boşluk ≥ 0,15.
+- Firmware + web: `../../firmware/ktm_deney_4x4/` (derlendi; donanımla doğrulanmadı). Plaka: `plaka/` (84,2 × 83,2; M3'ler kartın H3–H6'sıyla hizalı; plaka üstü kartta y = 27 mm).
+- **Serigrafi:** `sema/serigrafi.py` (küçük referanslar gizli, K11–K44, sıra etiketleri, başlık; bakıra dokunmaz). DRC: 1 serigrafi uyarısı.
+- **Üretim (29.11):** `python3 uretim/uret.py` → `uretim/cikti/`: `deney4x4_gerber_jlc.zip` (Gerber + Excellon PTH/NPTH), `deney4x4_bom_jlc.csv` (10 satır, 61 parça), `deney4x4_cpl_jlc.csv` (yalnız üst yüz), `elle_lehimlenecek.csv` (16 KTM, CD41–44 arka, XIAO, jumper, TP). LCSC: DRV5055A4QDBZR C266123, CD74HC4067SM96 C98457, MCP3202-CI/SN C56997 (29.11 lcsc.com araması); pasifler ve AO3401A JLC temel parça numaraları **doğrulanmadı**. KTM1301TA LCSC'de yok (DigiKey).
+- **Siparişten önce kalan:** JLC yükleme önizlemesinde SOT-23/SSOP dönüş açılarını kontrol, KiCad'de gözle bakış, CD74HC4067 stoğu, KTM numune adedi (16 + yedek). **Sipariş verilmedi.**

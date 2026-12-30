@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wireless HE Studio — 3B Model Demo (H3)</title>
+  <meta name="color-scheme" content="dark">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0c1212;
+      --card: rgba(22, 30, 30, 0.88);
+      --border: rgba(255, 255, 255, 0.11);
+      --accent: #a6f0ca;
+      --text: #eef5f2;
+      --muted: #93a6a0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #142220, var(--bg) 55%);
+      color: var(--text);
+      padding: 20px;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(320px, 1.35fr) minmax(280px, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .wrap { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      backdrop-filter: blur(12px);
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 18px;
+      font-weight: 650;
+    }
+    .sub {
+      margin: 0 0 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    #viewport {
+      width: 100%;
+      height: 460px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0b1111;
+    }
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .group:last-child { border-bottom: none; padding-bottom: 0; }
+    .label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    button {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    button:hover { background: rgba(255, 255, 255, 0.12); }
+    button.active {
+      background: rgba(166, 240, 202, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    input[type="range"] { width: 100%; accent-color: var(--accent); }
+    .log {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      color: var(--accent);
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 8px;
+      padding: 8px 10px;
+      min-height: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="card">
+      <div class="label-row">
+        <div>
+          <h1>Cihaz görünümü (3B Demo)</h1>
+          <p class="sub">Sürükle: döndür · kaydır: yakınlaştır · tuşa veya katman tuşuna tıkla</p>
+        </div>
+        <button type="button" id="btn-reset-cam">Kamerayı sıfırla</button>
+      </div>
+      <div id="viewport" aria-label="Macropad 3B model önizleme"></div>
+    </section>
+
+    <aside class="card controls">
+      <div class="group">
+        <div class="label-row">
+          <span>Seçili tuş</span>
+          <span id="selected-label">KEY 0</span>
+        </div>
+        <div class="btn-row" id="key-buttons"></div>
+      </div>
+
+      <div class="group">
+        <div class="label-row">
+          <span>Tuş basılma derinliği</span>
+          <span id="depth-label">0%</span>
+        </div>
+        <input type="range" id="depth-slider" min="0" max="100" value="0">
+        <div class="btn-row">
+          <button type="button" id="btn-press-selected">Seçili tuşa bas / bırak</button>
+          <button type="button" id="btn-press-wave">Dalga animasyonu</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="label-row">
+          <span>Katman göstergesi</span>
+          <span id="layer-label">Layer 1</span>
+        </div>
+        <div class="btn-row" id="layer-buttons"></div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);">
+          <input type="checkbox" id="chk-layer-press"> Donanım Layer tuşunu basılı tut
+        </label>
+      </div>
+
+      <div class="group">
+        <div class="label-row">
+          <span>LED önizleme</span>
+        </div>
+        <div class="btn-row" id="led-buttons">
+          <button type="button" data-led="off">Kapalı</button>
+          <button type="button" data-led="mint" class="active">Mint Sabit</button>
+          <button type="button" data-led="rainbow">Gökkuşağı</button>
+          <button type="button" data-led="breathe">Nefes</button>
+        </div>
+      </div>
+
+      <div class="group">
+        <div class="label-row">
+          <span>İç yapı / PCB görünümü</span>
+          <span id="stage-label">1 / 5</span>
+        </div>
+        <div class="btn-row" id="stage-buttons">
+          <button type="button" data-stage="0" class="active">Birleştirilmiş</button>
+          <button type="button" data-stage="1">Tuş kapakları</button>
+          <button type="button" data-stage="2">Switchler</button>
+          <button type="button" data-stage="3">Plate ve PCB</button>
+          <button type="button" data-stage="4">PCB</button>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);">
+          <input type="checkbox" id="chk-pcb"> PCB'yi (Node_0) göster
+        </label>
+      </div>
+
+      <div class="log" id="event-log">Hazır — bir tuşa tıklayın veya sürükleyin.</div>
+    </aside>
+  </div>
+
+  <script type="module">
+    import { createModelView } from '../js/model3d.js';
+
+    const viewport = document.getElementById('viewport');
+    const eventLog = document.getElementById('event-log');
+    const selectedLabel = document.getElementById('selected-label');
+    const depthLabel = document.getElementById('depth-label');
+    const depthSlider = document.getElementById('depth-slider');
+    const layerLabel = document.getElementById('layer-label');
+    const stageLabel = document.getElementById('stage-label');
+    const chkPcb = document.getElementById('chk-pcb');
+    const chkLayerPress = document.getElementById('chk-layer-press');
+
+    let selectedKey = 0;
+    let currentLayer = 0;
+    let ledMode = 'mint';
+    let waveDemo = false;
+
+    const view = createModelView(viewport, {
+      onKeyClick(index) {
+        selectKey(index);
+        eventLog.textContent = `Tuş tıklandı: HE_KEY_${String(index).padStart(2, '0')} (kanal ${index})`;
+      },
+      onLayerClick() {
+        setLayer((currentLayer + 1) % 4);
+        eventLog.textContent = `Katman tuşu tıklandı -> Layer ${currentLayer + 1}`;
+      },
+    });
+
+    const keyButtonsEl = document.getElementById('key-buttons');
+    const keyBtns = [];
+    for (let i = 0; i < 12; i += 1) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = `K${i}`;
+      btn.addEventListener('click', () => selectKey(i));
+      keyButtonsEl.appendChild(btn);
+      keyBtns.push(btn);
+    }
+
+    const layerButtonsEl = document.getElementById('layer-buttons');
+    const layerBtns = [];
+    for (let i = 0; i < 4; i += 1) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = `Layer ${i + 1}`;
+      btn.addEventListener('click', () => setLayer(i));
+      layerButtonsEl.appendChild(btn);
+      layerBtns.push(btn);
+    }
+
+    function selectKey(idx) {
+      selectedKey = idx;
+      selectedLabel.textContent = `KEY ${idx}`;
+      keyBtns.forEach((b, i) => b.classList.toggle('active', i === idx));
+      view.setHighlightedKeys([idx]);
+    }
+
+    function setLayer(layer) {
+      currentLayer = layer;
+      layerLabel.textContent = `Layer ${layer + 1}`;
+      layerBtns.forEach((b, i) => b.classList.toggle('active', i === layer));
+      view.setLayer(layer);
+    }
+
+    depthSlider.addEventListener('input', () => {
+      waveDemo = false;
+      const pct = Number(depthSlider.value);
+      depthLabel.textContent = `${pct}%`;
+      view.setKeyDepth(selectedKey, pct / 100);
+    });
+
+    document.getElementById('btn-press-selected').addEventListener('click', () => {
+      waveDemo = false;
+      const next = Number(depthSlider.value) > 0 ? 0 : 100;
+      depthSlider.value = String(next);
+      depthLabel.textContent = `${next}%`;
+      view.setKeyDepth(selectedKey, next / 100);
+    });
+
+    document.getElementById('btn-press-wave').addEventListener('click', () => {
+      waveDemo = !waveDemo;
+      eventLog.textContent = waveDemo ? 'Tuş dalga testi açık' : 'Tuş dalga testi durduruldu';
+    });
+
+    document.getElementById('btn-reset-cam').addEventListener('click', () => {
+      view.resetCamera();
+    });
+
+    chkLayerPress.addEventListener('change', () => {
+      view.setLayerPressed(chkLayerPress.checked);
+    });
+
+    chkPcb.addEventListener('change', () => {
+      view.setPcbVisible(chkPcb.checked);
+    });
+
+    const stageBtns = [...document.querySelectorAll('#stage-buttons button')];
+    stageBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const s = Number(btn.dataset.stage);
+        stageBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        stageLabel.textContent = `${s + 1} / 5`;
+        view.setExplodedStage(s);
+        if (s > 0) chkPcb.checked = true;
+      });
+    });
+
+    const ledBtns = [...document.querySelectorAll('#led-buttons button')];
+    ledBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        ledMode = btn.dataset.led;
+        ledBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        if (ledMode === 'off') view.setLeds(new Array(12).fill(null));
+        if (ledMode === 'mint') view.setLeds(new Array(12).fill('#A6F0CA'));
+      });
+    });
+
+    selectKey(0);
+    setLayer(0);
+    view.setLeds(new Array(12).fill('#A6F0CA'));
+
+    function tick(now) {
+      const t = now / 1000;
+      if (ledMode === 'rainbow') {
+        const colors = Array.from({ length: 12 }, (_, i) => {
+          const hue = ((i / 12 + t * 0.25) % 1) * 360;
+          return `hsl(${hue.toFixed(1)}, 80%, 60%)`;
+        });
+        view.setLeds(colors);
+      } else if (ledMode === 'breathe') {
+        const a = 0.1 + 0.9 * (0.5 - 0.5 * Math.cos(t * 2.2));
+        view.setLeds(new Array(12).fill(`rgba(166, 240, 202, ${a.toFixed(3)})`));
+      }
+
+      if (waveDemo) {
+        for (let i = 0; i < 12; i += 1) {
+          const d = 0.5 - 0.5 * Math.cos(t * 4 - i * 0.45);
+          view.setKeyDepth(i, d);
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

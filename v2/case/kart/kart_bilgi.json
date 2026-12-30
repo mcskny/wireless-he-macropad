@@ -1,0 +1,3466 @@
+{
+ "kart_bbox_mm": [
+  68.504,
+  62.93,
+  133.704,
+  163.13
+ ],
+ "kalinlik_mm": 1.6,
+ "parcalar": [
+  {
+   "ref": "U23",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 120.004,
+   "y": 133.543,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.279,
+    131.543,
+    122.729,
+    135.318
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO5",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 100.326,
+   "y": 120.128,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.466,
+    118.068,
+    103.186,
+    122.188
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U13",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 120.282,
+   "y": 148.101,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.557,
+    146.101,
+    123.007,
+    149.876
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C32",
+   "deger": "2.2uF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 130.5,
+   "y": 109.0,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    128.825,
+    108.245,
+    132.175,
+    109.755
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX12",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 80.72,
+   "y": 153.433,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    74.765,
+    152.558,
+    86.675,
+    154.308
+   ],
+   "delikler": [
+    {
+     "x": 75.64,
+     "y": 153.433,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 85.8,
+     "y": 153.433,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "C69",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 98.6,
+   "y": 136.01,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    98.115,
+    135.075,
+    99.085,
+    136.945
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX1",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 118.92,
+   "y": 96.133,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    112.965,
+    95.258,
+    124.875,
+    97.008
+   ],
+   "delikler": [
+    {
+     "x": 113.84,
+     "y": 96.133,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 124.0,
+     "y": 96.133,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "C52",
+   "deger": "2.2u",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 113.1,
+   "y": 81.2,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    112.615,
+    80.265,
+    113.585,
+    82.135
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO12",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 119.722,
+   "y": 158.374,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.862,
+    156.314,
+    122.582,
+    160.434
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U34",
+   "deger": "SN74AHCT1G125DCKR",
+   "fp": "afadfsfaf:DCK5",
+   "x": 80.4,
+   "y": 83.8,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    78.4442,
+    82.3903,
+    82.3558,
+    85.2097
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C68",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 78.73,
+   "y": 136.3,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    77.795,
+    135.815,
+    79.665,
+    136.785
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U20",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 119.202,
+   "y": 114.821,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.477,
+    112.821,
+    121.927,
+    116.596
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R33",
+   "deger": "1.5K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 101.8,
+   "y": 87.3,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    101.045,
+    85.625,
+    102.555,
+    88.975
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R31",
+   "deger": "10K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 106.1,
+   "y": 83.6,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    104.425,
+    82.845,
+    107.775,
+    84.355
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO7",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 80.854,
+   "y": 139.172,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.994,
+    137.112,
+    83.714,
+    141.232
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "SW2",
+   "deger": "Lay_button",
+   "fp": "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB",
+   "x": 83.26,
+   "y": 67.52,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    73.675,
+    65.555,
+    87.765,
+    79.645
+   ],
+   "delikler": [
+    {
+     "x": 75.64,
+     "y": 72.6,
+     "cap": 1.7,
+     "npth": true
+    },
+    {
+     "x": 80.72,
+     "y": 72.6,
+     "cap": 4.0,
+     "npth": true
+    },
+    {
+     "x": 85.8,
+     "y": 72.6,
+     "cap": 1.7,
+     "npth": true
+    },
+    {
+     "x": 83.26,
+     "y": 67.52,
+     "cap": 1.5,
+     "npth": false
+    },
+    {
+     "x": 76.91,
+     "y": 70.06,
+     "cap": 1.5,
+     "npth": false
+    }
+   ]
+  },
+  {
+   "ref": "C55",
+   "deger": "DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 121.72,
+   "y": 71.48,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    120.785,
+    70.995,
+    122.655,
+    71.965
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX5",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 99.78,
+   "y": 115.206,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    93.825,
+    114.331,
+    105.735,
+    116.081
+   ],
+   "delikler": [
+    {
+     "x": 94.7,
+     "y": 115.206,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 104.86,
+     "y": 115.206,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "C71",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 79.34,
+   "y": 154.92,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    78.405,
+    154.435,
+    80.275,
+    155.405
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "X1",
+   "deger": "CM8V-T1A-32.768KHZ-12.5PF-20PPM-TA-QA",
+   "fp": "macropad:CRYSTAL-SMD_L2.0-W1.2",
+   "x": 112.4,
+   "y": 68.7,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    110.925,
+    67.745,
+    113.875,
+    69.665
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D2",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 81.0,
+   "y": 143.783,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    78.275,
+    142.008,
+    83.725,
+    145.783
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C57",
+   "deger": "100nF",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 115.23,
+   "y": 85.13,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    114.295,
+    84.645,
+    116.165,
+    85.615
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX7",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 118.92,
+   "y": 134.333,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    112.965,
+    133.458,
+    124.875,
+    135.208
+   ],
+   "delikler": [
+    {
+     "x": 113.84,
+     "y": 134.333,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 124.0,
+     "y": 134.333,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "U11",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 81.39,
+   "y": 147.951,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.665,
+    145.951,
+    84.115,
+    149.726
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R51",
+   "deger": "100k",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 130.75,
+   "y": 111.75,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    130.255,
+    110.795,
+    131.245,
+    112.705
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D3",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 99.5,
+   "y": 105.406,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    96.775,
+    103.631,
+    102.225,
+    107.406
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D6",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 118.9,
+   "y": 143.8,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    116.175,
+    142.025,
+    121.625,
+    145.8
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U26",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 119.75,
+   "y": 152.673,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.025,
+    150.673,
+    122.475,
+    154.448
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D12",
+   "deger": "BAT54WS",
+   "fp": "Diode_SMD:D_SOD-323",
+   "x": 108.33,
+   "y": 86.6775,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    107.355,
+    85.0525,
+    109.305,
+    88.3475
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U6",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.226,
+   "y": 109.918,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.501,
+    107.918,
+    102.951,
+    111.693
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C8",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 121.8,
+   "y": 84.3,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    120.125,
+    83.545,
+    123.475,
+    85.055
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R32",
+   "deger": "10K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 100.6,
+   "y": 83.6,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    99.845,
+    81.925,
+    101.355,
+    85.275
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R48",
+   "deger": "470k",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 112.79,
+   "y": 86.51,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    111.835,
+    86.015,
+    113.745,
+    87.005
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U33",
+   "deger": "TPS61023DRLR",
+   "fp": "TPS61023DRLR:SOT563-ORI",
+   "x": 127.75625,
+   "y": 123.29375,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    126.89275,
+    122.19375,
+    128.61975,
+    124.39375
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "Z1",
+   "deger": "BQ25300RTER",
+   "fp": "ssfsf:QFN50P300X300X80-17N-D",
+   "x": 106.07,
+   "y": 80.3,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    103.895,
+    78.125,
+    108.245,
+    82.475
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "L4",
+   "deger": "10uH",
+   "fp": "Inductor_SMD:L_0805_2012Metric",
+   "x": 109.9,
+   "y": 80.6,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    109.025,
+    78.825,
+    110.775,
+    82.375
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX6",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 80.72,
+   "y": 115.233,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    74.765,
+    114.358,
+    86.675,
+    116.108
+   ],
+   "delikler": [
+    {
+     "x": 75.64,
+     "y": 115.233,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 85.8,
+     "y": 115.233,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "C33",
+   "deger": "2.2uF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 129.6375,
+   "y": 101.0,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    128.8825,
+    99.325,
+    130.3925,
+    102.675
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "SW1",
+   "deger": "Boot_bttn",
+   "fp": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+   "x": 130.49,
+   "y": 80.47,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    127.665,
+    78.645,
+    133.315,
+    82.295
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "AE1",
+   "deger": "Antenna_Shield",
+   "fp": "RF_Antenna:Texas_SWRA117D_2.4GHz_Right",
+   "x": 121.25,
+   "y": 68.825,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.975,
+    63.15,
+    133.625,
+    69.25
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U18",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 81.112,
+   "y": 115.009,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.387,
+    113.009,
+    83.837,
+    116.784
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U2",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.93,
+   "y": 91.523,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.205,
+    89.523,
+    83.655,
+    93.298
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D8",
+   "deger": "LED",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "x": 92.9,
+   "y": 65.1,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    91.355,
+    64.305,
+    94.405,
+    65.895
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO3",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 118.96,
+   "y": 101.066,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.1,
+    99.006,
+    121.82,
+    103.126
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO8",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 99.71,
+   "y": 139.211,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    96.85,
+    137.151,
+    102.57,
+    141.271
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U3",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.366,
+   "y": 91.346,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.641,
+    89.346,
+    103.091,
+    93.121
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R49",
+   "deger": "100k",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 115.23,
+   "y": 87.9,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    114.275,
+    87.405,
+    116.185,
+    88.395
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C51",
+   "deger": "0.47u",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 122.6,
+   "y": 73.7,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    122.115,
+    72.765,
+    123.085,
+    74.635
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO6",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 119.202,
+   "y": 120.155,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.342,
+    118.095,
+    122.062,
+    122.215
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R40",
+   "deger": "270R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 92.82,
+   "y": 67.56,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    91.145,
+    66.805,
+    94.495,
+    68.315
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "X2",
+   "deger": "CJ13-320001210A20",
+   "fp": "macropad:OSC-SMD_4P-L3.2-W2.5-CJ13-320001210A20",
+   "x": 125.8,
+   "y": 74.6,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    123.695,
+    72.555,
+    128.165,
+    76.355
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "",
+   "deger": "LOGO",
+   "fp": "LOGO",
+   "x": 90.2625,
+   "y": 143.6005,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    86.2275,
+    141.5655,
+    94.7725,
+    146.1005
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R45",
+   "deger": "270R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 92.83,
+   "y": 83.31,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    91.155,
+    82.555,
+    94.505,
+    84.065
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R22",
+   "deger": "5,1K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 101.84,
+   "y": 66.26,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    101.085,
+    64.585,
+    102.595,
+    67.935
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C12",
+   "deger": "2.2u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 100.3,
+   "y": 77.6,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    99.545,
+    75.925,
+    101.055,
+    79.275
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U7",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 119.534,
+   "y": 110.045,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.809,
+    108.045,
+    122.259,
+    111.82
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX2",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 99.82,
+   "y": 96.206,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    93.865,
+    95.331,
+    105.775,
+    97.081
+   ],
+   "delikler": [
+    {
+     "x": 94.74,
+     "y": 96.206,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 104.9,
+     "y": 96.206,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "U10",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 120.512,
+   "y": 128.971,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.787,
+    126.971,
+    123.237,
+    130.746
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U15",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.7,
+   "y": 95.333,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.975,
+    93.333,
+    83.425,
+    97.108
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R35",
+   "deger": "750K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 124.55625,
+   "y": 123.59375,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    122.88125,
+    122.83875,
+    126.23125,
+    124.34875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U31",
+   "deger": "USBLC6-2SC6",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "x": 87.61,
+   "y": 84.42,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    85.535,
+    82.52,
+    89.685,
+    86.145
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX10",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 118.92,
+   "y": 153.433,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    112.965,
+    152.558,
+    124.875,
+    154.308
+   ],
+   "delikler": [
+    {
+     "x": 113.84,
+     "y": 153.433,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 124.0,
+     "y": 153.433,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "C19",
+   "deger": "10u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 128.15625,
+   "y": 126.79375,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    127.40125,
+    125.11875,
+    128.91125,
+    128.46875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R30",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 126.55625,
+   "y": 127.69375,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    125.80125,
+    126.01875,
+    127.31125,
+    129.36875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R46",
+   "deger": "0R",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 121.23,
+   "y": 73.16,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    120.735,
+    72.205,
+    121.725,
+    74.115
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U17",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 120.004,
+   "y": 95.337,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.279,
+    93.337,
+    122.729,
+    97.112
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO4",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 80.6,
+   "y": 120.268,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.74,
+    118.208,
+    83.46,
+    122.328
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C53",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 108.4,
+   "y": 76.5,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    107.915,
+    75.565,
+    108.885,
+    77.435
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R47",
+   "deger": "1M",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 112.77,
+   "y": 87.92,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    111.815,
+    87.425,
+    113.725,
+    88.415
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U8",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.936,
+   "y": 129.683,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.211,
+    127.683,
+    83.661,
+    131.458
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D4",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 99.5,
+   "y": 144.006,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    96.775,
+    142.231,
+    102.225,
+    146.006
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO2",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 99.83,
+   "y": 101.139,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    96.97,
+    99.079,
+    102.69,
+    103.199
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D1",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.3,
+   "y": 105.683,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    77.575,
+    103.908,
+    83.025,
+    107.683
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C62",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 97.89,
+   "y": 97.96,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    96.955,
+    97.475,
+    98.825,
+    98.445
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C56",
+   "deger": "100n",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 112.8,
+   "y": 85.19,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    111.865,
+    84.705,
+    113.735,
+    85.675
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D5",
+   "deger": "BAT54A",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 118.8,
+   "y": 105.933,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    116.075,
+    104.158,
+    121.525,
+    107.933
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U19",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.35,
+   "y": 115.048,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.625,
+    113.048,
+    103.075,
+    116.823
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C72",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 98.12,
+   "y": 155.0,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    97.185,
+    154.515,
+    99.055,
+    155.485
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R29",
+   "deger": "20K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 103.0,
+   "y": 83.6,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    102.245,
+    81.925,
+    103.755,
+    85.275
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R41",
+   "deger": "270R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 92.82,
+   "y": 72.68,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    91.145,
+    71.925,
+    94.495,
+    73.435
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO1",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 80.676,
+   "y": 100.413,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.816,
+    98.353,
+    83.536,
+    102.473
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX4",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 118.88,
+   "y": 115.233,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    112.925,
+    114.358,
+    124.835,
+    116.108
+   ],
+   "delikler": [
+    {
+     "x": 113.8,
+     "y": 115.233,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 123.96,
+     "y": 115.233,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "NEO10",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 80.728,
+   "y": 158.161,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.868,
+    156.101,
+    83.588,
+    160.221
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U36",
+   "deger": "RT9080-33GJ5",
+   "fp": "AP2112K_3_3TRG1:SOT95P285X140-5N",
+   "x": 130.6375,
+   "y": 105.0,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    128.8125,
+    102.865,
+    132.4625,
+    107.669
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX9",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 80.72,
+   "y": 134.333,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    74.765,
+    133.458,
+    86.675,
+    135.208
+   ],
+   "delikler": [
+    {
+     "x": 75.64,
+     "y": 134.333,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 85.8,
+     "y": 134.333,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "U9",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.832,
+   "y": 128.988,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    98.107,
+    126.988,
+    103.557,
+    130.763
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U1",
+   "deger": "CH585M_C42381469",
+   "fp": "ch585:QFN-48_L5.0-W5.0-P0.35-TL-EP3.7-1",
+   "x": 117.64,
+   "y": 75.98,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    114.285,
+    73.08,
+    120.54,
+    78.88
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C14",
+   "deger": "2.2u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 101.8,
+   "y": 80.55,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    100.125,
+    79.795,
+    103.475,
+    81.305
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R36",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 124.55625,
+   "y": 125.09375,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    122.88125,
+    124.33875,
+    126.23125,
+    125.84875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C17",
+   "deger": "22u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 127.83125,
+   "y": 116.19375,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    126.15625,
+    115.43875,
+    129.50625,
+    116.94875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R34",
+   "deger": "10K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 110.1,
+   "y": 83.4,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    108.425,
+    82.645,
+    111.775,
+    84.155
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C49",
+   "deger": "4.7u",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 112.4,
+   "y": 73.15,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    111.465,
+    72.665,
+    113.335,
+    73.635
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U4",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 120.158,
+   "y": 91.477,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.433,
+    89.477,
+    122.883,
+    93.252
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C63",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 78.8,
+   "y": 97.68,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.865,
+    97.195,
+    79.735,
+    98.165
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C18",
+   "deger": "22u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 127.85625,
+   "y": 118.19375,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    126.18125,
+    117.43875,
+    129.53125,
+    118.94875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C54",
+   "deger": "0.5p",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 121.73,
+   "y": 70.39,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    120.795,
+    69.905,
+    122.665,
+    70.875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO11",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 99.738,
+   "y": 158.234,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    96.878,
+    156.174,
+    102.598,
+    160.294
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C66",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 96.65,
+   "y": 116.0,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    95.715,
+    115.515,
+    97.585,
+    116.485
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D9",
+   "deger": "LED",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "x": 92.9,
+   "y": 70.95,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    91.355,
+    70.155,
+    94.405,
+    71.745
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "SW3",
+   "deger": "Reset_bttn",
+   "fp": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+   "x": 130.5,
+   "y": 84.16,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    127.675,
+    82.335,
+    133.325,
+    85.985
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "L2",
+   "deger": "2.2u",
+   "fp": "fssffff:SRN4030HA2R2Y",
+   "x": 105.3,
+   "y": 71.2,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    102.05,
+    67.95,
+    108.55,
+    74.45
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C15",
+   "deger": "10u",
+   "fp": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+   "x": 109.9,
+   "y": 71.2,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    108.895,
+    69.295,
+    110.905,
+    73.105
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D13",
+   "deger": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "x": 127.35,
+   "y": 105.2,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    126.175,
+    102.825,
+    128.525,
+    107.62
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R44",
+   "deger": "270R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 92.81,
+   "y": 78.08,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    91.135,
+    77.325,
+    94.485,
+    78.835
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "J4",
+   "deger": "Debug",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
+   "x": 70.45,
+   "y": 82.6,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    68.655,
+    80.805,
+    72.245,
+    94.555
+   ],
+   "delikler": [
+    {
+     "x": 70.45,
+     "y": 82.6,
+     "cap": 1.0,
+     "npth": false
+    },
+    {
+     "x": 70.45,
+     "y": 85.14,
+     "cap": 1.0,
+     "npth": false
+    },
+    {
+     "x": 70.45,
+     "y": 87.68,
+     "cap": 1.0,
+     "npth": false
+    },
+    {
+     "x": 70.45,
+     "y": 90.22,
+     "cap": 1.0,
+     "npth": false
+    },
+    {
+     "x": 70.45,
+     "y": 92.76,
+     "cap": 1.0,
+     "npth": false
+    }
+   ]
+  },
+  {
+   "ref": "R37",
+   "deger": "100R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 76.9,
+   "y": 83.9,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    76.145,
+    82.225,
+    77.655,
+    85.575
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D11",
+   "deger": "LED",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "x": 92.9,
+   "y": 80.7,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    91.355,
+    79.905,
+    94.405,
+    81.495
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "L3",
+   "deger": "1.5u",
+   "fp": "1269AS-H-1R5M_P2:INDC2520X100N",
+   "x": 130.25625,
+   "y": 124.29375,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    128.87325,
+    122.31075,
+    131.63925,
+    126.27675
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D7",
+   "deger": "LED",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "x": 69.87,
+   "y": 67.3,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    69.075,
+    65.795,
+    70.665,
+    68.845
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U25",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.016,
+   "y": 152.646,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.291,
+    150.646,
+    102.741,
+    154.421
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U22",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.5,
+   "y": 133.256,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.775,
+    131.256,
+    103.225,
+    135.031
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C16",
+   "deger": "10u",
+   "fp": "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder",
+   "x": 102.6,
+   "y": 76.6,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    101.595,
+    74.695,
+    103.605,
+    78.505
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C13",
+   "deger": "47n",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 106.07,
+   "y": 76.7,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    104.395,
+    75.945,
+    107.745,
+    77.455
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "NEO9",
+   "deger": "SK6812MINI",
+   "fp": "LED_SMD:LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm",
+   "x": 119.75,
+   "y": 139.385,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    116.89,
+    137.325,
+    122.61,
+    141.445
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "Q5",
+   "deger": "AO3401A",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "x": 128.0,
+   "y": 111.75,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    126.045,
+    110.025,
+    129.955,
+    113.475
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX8",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 99.8,
+   "y": 134.3,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    93.845,
+    133.425,
+    105.755,
+    135.175
+   ],
+   "delikler": [
+    {
+     "x": 94.72,
+     "y": 134.3,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 104.88,
+     "y": 134.3,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "MX11",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 99.8,
+   "y": 153.406,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    93.845,
+    152.531,
+    105.755,
+    154.281
+   ],
+   "delikler": [
+    {
+     "x": 94.72,
+     "y": 153.406,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 104.88,
+     "y": 153.406,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "R28",
+   "deger": "1K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 129.7,
+   "y": 144.9875,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    128.945,
+    143.3125,
+    130.455,
+    146.6625
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C73",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 117.85,
+   "y": 155.02,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    116.915,
+    154.535,
+    118.785,
+    155.505
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C65",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 79.21,
+   "y": 117.36,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    78.275,
+    116.875,
+    80.145,
+    117.845
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U24",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 81.236,
+   "y": 152.573,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.511,
+    150.573,
+    83.961,
+    154.348
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U16",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 100.39,
+   "y": 95.41,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.665,
+    93.41,
+    103.115,
+    97.185
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U12",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 99.992,
+   "y": 148.328,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    97.267,
+    146.328,
+    102.717,
+    150.103
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R21",
+   "deger": "5,1K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 97.05,
+   "y": 66.26,
+   "aci": -90.0,
+   "yuz": "F",
+   "kutu": [
+    96.295,
+    64.585,
+    97.805,
+    67.935
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C67",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 118.1,
+   "y": 117.17,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    117.165,
+    116.685,
+    119.035,
+    117.655
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U5",
+   "deger": "TCS40DLR",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.782,
+   "y": 110.199,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    78.057,
+    108.199,
+    83.507,
+    111.974
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "D10",
+   "deger": "LED",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "x": 92.9,
+   "y": 75.2,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    91.355,
+    74.405,
+    94.405,
+    75.995
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C50",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 120.25,
+   "y": 71.2,
+   "aci": 90.0,
+   "yuz": "F",
+   "kutu": [
+    119.765,
+    70.265,
+    120.735,
+    72.135
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R50",
+   "deger": "100k",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 115.21,
+   "y": 86.48,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    114.255,
+    85.985,
+    116.165,
+    86.975
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R38",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 121.8,
+   "y": 82.2,
+   "aci": 180.0,
+   "yuz": "F",
+   "kutu": [
+    120.125,
+    81.445,
+    123.475,
+    82.955
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "MX3",
+   "deger": "1.25U",
+   "fp": "afadfsfaf:switchsocket",
+   "x": 80.768,
+   "y": 96.129,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    74.813,
+    95.254,
+    86.723,
+    97.004
+   ],
+   "delikler": [
+    {
+     "x": 75.688,
+     "y": 96.129,
+     "cap": 1.75,
+     "npth": true
+    },
+    {
+     "x": 85.848,
+     "y": 96.129,
+     "cap": 1.75,
+     "npth": true
+    }
+   ]
+  },
+  {
+   "ref": "U21",
+   "deger": "DRV5055A4",
+   "fp": "Package_TO_SOT_SMD:SOT-23_Handsoldering",
+   "x": 80.628,
+   "y": 133.951,
+   "aci": 0.0,
+   "yuz": "F",
+   "kutu": [
+    77.903,
+    131.951,
+    83.353,
+    135.726
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C45",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 120.004,
+   "y": 133.035,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    118.329,
+    132.28,
+    121.679,
+    133.79
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C20",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.676,
+   "y": 100.413,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    79.921,
+    98.738,
+    81.431,
+    102.088
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C23",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.374,
+   "y": 120.409,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    79.619,
+    118.734,
+    81.129,
+    122.084
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C37",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.676,
+   "y": 95.079,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    79.001,
+    94.324,
+    82.351,
+    95.834
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C41",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 100.834,
+   "y": 113.778,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    99.159,
+    113.023,
+    102.509,
+    114.533
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C29",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.728,
+   "y": 158.161,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    79.973,
+    156.486,
+    81.483,
+    159.836
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C47",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 99.992,
+   "y": 152.138,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    98.317,
+    151.383,
+    101.667,
+    152.893
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R27",
+   "deger": "100R",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 131.5,
+   "y": 150.2,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    130.745,
+    148.525,
+    132.255,
+    151.875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "Q3",
+   "deger": "AO3400A",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "x": 129.0,
+   "y": 140.0,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    127.275,
+    138.045,
+    130.725,
+    141.955
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "TH1",
+   "deger": "10k NTC (103AT) DNP",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "x": 124.5,
+   "y": 156.3,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    123.745,
+    154.795,
+    125.255,
+    157.805
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C11",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 128.2,
+   "y": 150.7,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    126.525,
+    149.945,
+    129.875,
+    151.455
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R11",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 98.548,
+   "y": 109.968,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    97.793,
+    108.293,
+    99.303,
+    111.643
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C7",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 106.0,
+   "y": 82.2,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    105.245,
+    80.525,
+    106.755,
+    83.875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C26",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.882,
+   "y": 139.285,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    80.127,
+    137.61,
+    81.637,
+    140.96
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C39",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 120.004,
+   "y": 94.829,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    118.329,
+    94.074,
+    121.679,
+    95.584
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R9",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 118.48,
+   "y": 91.527,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    117.725,
+    89.852,
+    119.235,
+    93.202
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U37",
+   "deger": "LP5907MFX-3.3/NOPB",
+   "fp": "Package_TO_SOT_SMD:SOT-23-5",
+   "x": 92.575276,
+   "y": 83.92,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    90.500276,
+    82.02,
+    94.650276,
+    85.645
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C6",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 107.6,
+   "y": 82.2,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    106.845,
+    80.525,
+    108.355,
+    83.875
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R25",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 130.03,
+   "y": 97.6,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    129.275,
+    95.925,
+    130.785,
+    99.275
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C60",
+   "deger": "100nF",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 104.0,
+   "y": 81.5,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    103.515,
+    80.565,
+    104.485,
+    82.435
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R53",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 102.4,
+   "y": 81.5,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    101.905,
+    80.545,
+    102.895,
+    82.455
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R18",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 118.226,
+   "y": 148.101,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    117.471,
+    146.426,
+    118.981,
+    149.776
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R43",
+   "deger": "10K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 125.9,
+   "y": 88.9,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    125.145,
+    87.225,
+    126.655,
+    90.575
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C40",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 81.2895,
+   "y": 113.805,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    79.6145,
+    113.05,
+    82.9645,
+    114.56
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "J1",
+   "deger": "18650 Li-ion (3.7V-4.2V)",
+   "fp": "648102131822:648102131822",
+   "x": 130.4,
+   "y": 156.3,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    126.45,
+    153.05,
+    133.6,
+    159.55
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R52",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0402_1005Metric",
+   "x": 100.8,
+   "y": 81.5,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    100.305,
+    80.545,
+    101.295,
+    82.455
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C48",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 119.496,
+   "y": 152.165,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    117.821,
+    151.41,
+    121.171,
+    152.92
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R12",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 117.932,
+   "y": 109.995,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    117.177,
+    108.32,
+    118.687,
+    111.67
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R15",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 118.988,
+   "y": 128.971,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    118.233,
+    127.296,
+    119.743,
+    130.646
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C38",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 100.112,
+   "y": 94.902,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    98.437,
+    94.147,
+    101.787,
+    95.657
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C43",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 80.628,
+   "y": 133.443,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    78.953,
+    132.688,
+    82.303,
+    134.198
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R6",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 87.37,
+   "y": 84.68,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    86.615,
+    83.005,
+    88.125,
+    86.355
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C59",
+   "deger": "1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "x": 97.38,
+   "y": 82.905,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    96.625,
+    81.4,
+    98.135,
+    84.41
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "Q4",
+   "deger": "AO3400A",
+   "fp": "Package_TO_SOT_SMD:SOT-23",
+   "x": 124.5,
+   "y": 144.0,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    122.775,
+    142.045,
+    126.225,
+    145.955
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C10",
+   "deger": "10n",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 123.9,
+   "y": 91.5,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    122.225,
+    90.745,
+    125.575,
+    92.255
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U32",
+   "deger": "DW01A",
+   "fp": "Package_TO_SOT_SMD:SOT-23-6",
+   "x": 128.7,
+   "y": 147.9,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    126.8,
+    145.825,
+    130.425,
+    149.975
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C5",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 91.4,
+   "y": 87.59,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    89.725,
+    86.835,
+    93.075,
+    88.345
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R24",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 123.5,
+   "y": 93.2,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    121.825,
+    92.445,
+    125.175,
+    93.955
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C46",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 81.49,
+   "y": 152.065,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    79.815,
+    151.31,
+    83.165,
+    152.82
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C44",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 100.246,
+   "y": 132.748,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    98.571,
+    131.993,
+    101.921,
+    133.503
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R7",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 79.406,
+   "y": 91.523,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    78.651,
+    89.848,
+    80.161,
+    93.198
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "J3",
+   "deger": "Encoder",
+   "fp": "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal",
+   "x": 130.28,
+   "y": 91.48,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    126.975,
+    87.055,
+    133.585,
+    95.905
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C31",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 119.75,
+   "y": 158.261,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    118.995,
+    156.586,
+    120.505,
+    159.936
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R14",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 98.976,
+   "y": 128.938,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    98.221,
+    127.263,
+    99.731,
+    130.613
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C30",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 99.738,
+   "y": 158.234,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    98.983,
+    156.559,
+    100.493,
+    159.909
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R23",
+   "deger": "100K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 123.2,
+   "y": 88.9,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    121.525,
+    88.145,
+    124.875,
+    89.655
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C24",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 100.326,
+   "y": 120.128,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    99.571,
+    118.453,
+    101.081,
+    121.803
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R17",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 97.96,
+   "y": 148.328,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    97.205,
+    146.653,
+    98.715,
+    150.003
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R16",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 79.712,
+   "y": 148.001,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    78.957,
+    146.326,
+    80.467,
+    149.676
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C28",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 119.75,
+   "y": 139.385,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    118.995,
+    137.71,
+    120.505,
+    141.06
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C27",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 99.738,
+   "y": 139.098,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    98.983,
+    137.423,
+    100.493,
+    140.773
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C22",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 118.734,
+   "y": 101.0785,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    117.979,
+    99.4035,
+    119.489,
+    102.7535
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R42",
+   "deger": "10K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 131.86,
+   "y": 97.54,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    131.105,
+    95.865,
+    132.615,
+    99.215
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C21",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 99.858,
+   "y": 101.252,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    99.103,
+    99.577,
+    100.613,
+    102.927
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C64",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 117.32,
+   "y": 94.25,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    116.835,
+    93.315,
+    117.805,
+    95.185
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "J2",
+   "deger": "USB_C_Receptacle_USB2.0_16P",
+   "fp": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+   "x": 95.12,
+   "y": 67.09,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    89.775,
+    62.915,
+    100.465,
+    72.385
+   ],
+   "delikler": [
+    {
+     "x": 92.23,
+     "y": 69.69,
+     "cap": 0.65,
+     "npth": true
+    },
+    {
+     "x": 98.01,
+     "y": 69.69,
+     "cap": 0.65,
+     "npth": true
+    },
+    {
+     "x": 90.8,
+     "y": 66.04,
+     "cap": 0.6,
+     "npth": false
+    },
+    {
+     "x": 90.8,
+     "y": 70.22,
+     "cap": 0.6,
+     "npth": false
+    },
+    {
+     "x": 99.44,
+     "y": 66.04,
+     "cap": 0.6,
+     "npth": false
+    },
+    {
+     "x": 99.44,
+     "y": 70.22,
+     "cap": 0.6,
+     "npth": false
+    }
+   ]
+  },
+  {
+   "ref": "C42",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 119.456,
+   "y": 114.059,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    117.781,
+    113.304,
+    121.131,
+    114.814
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C61",
+   "deger": "100uF",
+   "fp": "Capacitor_SMD:C_1206_3216Metric",
+   "x": 126.5,
+   "y": 119.1,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    125.325,
+    116.775,
+    127.675,
+    121.425
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U29",
+   "deger": "SN74HC165PWR",
+   "fp": "SN74HC165PWR:SOP65P640X120-16N",
+   "x": 89.7,
+   "y": 130.0,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    85.31,
+    127.225,
+    93.63,
+    132.775
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R10",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 79.104,
+   "y": 110.249,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    78.349,
+    108.574,
+    79.859,
+    111.924
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C70",
+   "deger": "10nF DNP",
+   "fp": "Capacitor_SMD:C_0402_1005Metric",
+   "x": 118.5,
+   "y": 134.89,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    118.015,
+    133.955,
+    118.985,
+    135.825
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R13",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 79.104,
+   "y": 129.7365,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    78.349,
+    128.0615,
+    79.859,
+    131.4115
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C25",
+   "deger": "0.1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 119.202,
+   "y": 120.155,
+   "aci": -90.0,
+   "yuz": "B",
+   "kutu": [
+    118.447,
+    118.48,
+    119.957,
+    121.83
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R26",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 80.6,
+   "y": 76.8,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    78.925,
+    76.045,
+    82.275,
+    77.555
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "R8",
+   "deger": "47K",
+   "fp": "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder",
+   "x": 98.588,
+   "y": 91.346,
+   "aci": 90.0,
+   "yuz": "B",
+   "kutu": [
+    97.833,
+    89.671,
+    99.343,
+    93.021
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C9",
+   "deger": "10n",
+   "fp": "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder",
+   "x": 124.8,
+   "y": 86.2,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    123.125,
+    85.445,
+    126.475,
+    86.955
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "U30",
+   "deger": "SN74HC165PWR",
+   "fp": "SN74HC165PWR:SOP65P640X120-16N",
+   "x": 109.7,
+   "y": 128.833,
+   "aci": 0.0,
+   "yuz": "B",
+   "kutu": [
+    105.31,
+    126.058,
+    113.63,
+    131.608
+   ],
+   "delikler": []
+  },
+  {
+   "ref": "C58",
+   "deger": "1u",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "x": 96.79,
+   "y": 87.16,
+   "aci": 180.0,
+   "yuz": "B",
+   "kutu": [
+    95.285,
+    86.405,
+    98.295,
+    87.915
+   ],
+   "delikler": []
+  }
+ ]
+}

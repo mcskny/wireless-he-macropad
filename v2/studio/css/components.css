@@ -1,0 +1,1022 @@
+/* Wireless HE Studio — Birleşik Sayfa Bileşenleri (H4 / H5 / H6 / H7 / H8)
+   Tüm sayfalar için tek cam kart, düğme, sekme, sürgü, toggle, rozet ve boş durum dili. */
+
+/* -------------------------------------------------------------------------- */
+/* Cam Kartlar & Başlık Hiyerarşisi                                           */
+/* -------------------------------------------------------------------------- */
+
+.h4-card,
+.h5-card {
+  position: relative;
+  background: var(--card-bg);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card), inset 0 1px 0 var(--specular);
+  padding: 20px 22px;
+  transition: border-color var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+
+.h5-card {
+  display: grid;
+  gap: 15px;
+}
+
+.h4-title,
+.h5-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  letter-spacing: -0.014em;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+.h4-sub,
+.h5-sub {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.h5-eyebrow,
+.h7-battery-eyebrow {
+  font-size: 10.5px;
+  font-weight: 760;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.h4-note,
+.h5-note,
+.h7-caption,
+.h7-caption-sm {
+  color: var(--muted);
+  line-height: 1.48;
+}
+
+.h5-warn {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: var(--radius-control);
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn);
+  font-size: 12px;
+  font-weight: 560;
+  line-height: 1.45;
+}
+
+.h5-warn[hidden] {
+  display: none;
+}
+
+.h5-ok {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12.5px;
+  font-weight: 660;
+  color: var(--accent);
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Rozetler (Durum, Demo, BLE, Uyarı)                                         */
+/* -------------------------------------------------------------------------- */
+
+.h4-badge,
+.h5-badge,
+.h7-state-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  font-size: 11px;
+  font-weight: 720;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--muted);
+  box-shadow: inset 0 1px 0 var(--specular);
+}
+
+.h4-badge.is-accent,
+.h5-badge,
+.h7-state-tag.is-active {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 13%, transparent);
+}
+
+.h4-badge.is-warn,
+.h4-badge.is-demo,
+.h5-badge.warn,
+.h5-badge.demo {
+  color: var(--warn);
+  border-color: var(--warn-border);
+  background: var(--warn-bg);
+}
+
+.h4-badge.is-ble {
+  color: var(--info);
+  border-color: var(--info-border);
+  background: var(--info-bg);
+}
+
+.h5-badge.muted {
+  color: var(--muted);
+  border-color: var(--border);
+  background: var(--surface-subtle);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Düğmeler (.h4-btn, .h5-btn — .btn ile tek dil)                             */
+/* -------------------------------------------------------------------------- */
+
+.h4-btn,
+.h5-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-block-size: 33px;
+  padding: 6px 13px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 620;
+  cursor: pointer;
+  box-shadow: inset 0 1px 0 var(--specular);
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    transform var(--dur-fast) var(--ease-out),
+    color var(--dur-base) var(--ease-out);
+}
+
+.h4-btn:hover:not(:disabled),
+.h5-btn:hover:not(:disabled) {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+  filter: none;
+}
+
+.h4-btn:active:not(:disabled),
+.h5-btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.99);
+}
+
+.h4-btn:disabled,
+.h5-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.h4-btn.is-primary,
+.h5-btn.primary {
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+  color: var(--accent-ink);
+  border-color: color-mix(in srgb, var(--accent) 60%, transparent);
+  font-weight: 720;
+  box-shadow: var(--shadow-btn-primary);
+}
+
+.h4-btn.is-primary:hover:not(:disabled),
+.h5-btn.primary:hover:not(:disabled) {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 92%, #ffffff) 0%,
+    var(--accent) 100%
+  );
+  border-color: var(--accent);
+}
+
+.h5-btn.danger {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border-color: var(--danger-border);
+}
+
+.h5-btn.danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--danger) 22%, transparent);
+  border-color: var(--danger);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Sekmeli Kontroller (Segmented: .h4-seg, .h5-segmented, .h7-segmented)      */
+/* -------------------------------------------------------------------------- */
+
+.h4-seg,
+.h5-segmented,
+.h7-segmented {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.16);
+}
+
+.h5-segmented {
+  flex-wrap: wrap;
+}
+
+.h6-seg-full,
+.h7-segmented {
+  display: grid;
+}
+
+.h4-seg button,
+.h5-seg-btn,
+.h7-seg-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  padding: 6px 13px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 620;
+  cursor: pointer;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+
+.h4-seg button:hover:not(:disabled):not(.is-active),
+.h5-seg-btn:hover:not(:disabled):not(.active),
+.h7-seg-btn:hover:not(:disabled):not(.active) {
+  color: var(--text);
+  background: var(--surface-subtle);
+}
+
+.h4-seg button.is-active,
+.h5-seg-btn.active,
+.h7-seg-btn.active {
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+  color: var(--accent-ink);
+  border-color: color-mix(in srgb, var(--accent) 65%, transparent);
+  font-weight: 720;
+  box-shadow: 0 4px 12px -4px var(--accent-glow), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Form Alanları (Input, Select, Textarea)                                    */
+/* -------------------------------------------------------------------------- */
+
+.h5-input,
+.h5-select,
+.h4-diag-cell select,
+.h8-macro-editor {
+  background: var(--surface-inset);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  padding: 8px 11px;
+  font-size: 13px;
+  transition: border-color var(--dur-base) var(--ease-out), background-color var(--dur-base) var(--ease-out);
+}
+
+.h5-input:hover:not(:disabled),
+.h5-select:hover:not(:disabled),
+.h4-diag-cell select:hover:not(:disabled),
+.h8-macro-editor:hover:not(:disabled) {
+  border-color: var(--border-strong);
+}
+
+.h5-input::placeholder,
+.h8-macro-editor::placeholder {
+  color: color-mix(in srgb, var(--muted) 72%, transparent);
+}
+
+.h8-macro-editor {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  padding: 10px 12px;
+}
+
+.h5-task-box {
+  padding: 10px 13px;
+  border-radius: 11px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+  font-weight: 660;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Özel Sürgüler (Range Sliders)                                              */
+/* -------------------------------------------------------------------------- */
+
+.studio-shell input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: 100%;
+  block-size: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.studio-shell input[type="range"]:disabled {
+  cursor: not-allowed;
+}
+
+.studio-shell input[type="range"]::-webkit-slider-runnable-track {
+  block-size: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+}
+
+.studio-shell input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: 17px;
+  block-size: 17px;
+  margin-block-start: -6.5px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+  border: 2px solid var(--card-elevated);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent);
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+
+.studio-shell input[type="range"]:hover:not(:disabled)::-webkit-slider-thumb {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 4px var(--accent-glow), 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.studio-shell input[type="range"]::-moz-range-track {
+  block-size: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+}
+
+.studio-shell input[type="range"]::-moz-range-progress {
+  block-size: 6px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+}
+
+.studio-shell input[type="range"]::-moz-range-thumb {
+  inline-size: 15px;
+  block-size: 15px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(180deg, var(--accent) 0%, var(--accent-strong) 100%);
+  border: 2px solid var(--card-elevated);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-fast) var(--ease-out);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Modern Toggle Anahtarları & Değiştirici Çipleri                            */
+/* -------------------------------------------------------------------------- */
+
+.h4-switch,
+.h5-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 560;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.h4-switch input[type="checkbox"],
+.h5-check:not(.h5-mod-chip) input[type="checkbox"] {
+  -webkit-appearance: none;
+  appearance: none;
+  position: relative;
+  inline-size: 36px;
+  block-size: 20px;
+  margin: 0;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--surface-inset);
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+
+.h4-switch input[type="checkbox"]::after,
+.h5-check:not(.h5-mod-chip) input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 2px;
+  inset-inline-start: 2px;
+  inline-size: 14px;
+  block-size: 14px;
+  border-radius: var(--radius-pill);
+  background: var(--muted);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out);
+}
+
+.h4-switch input[type="checkbox"]:checked,
+.h5-check:not(.h5-mod-chip) input[type="checkbox"]:checked {
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
+  border-color: var(--accent);
+  box-shadow: 0 0 12px -2px var(--accent-glow);
+}
+
+.h4-switch input[type="checkbox"]:checked::after,
+.h5-check:not(.h5-mod-chip) input[type="checkbox"]:checked::after {
+  transform: translateX(16px);
+  background: var(--accent);
+}
+
+/* Katmanlar sayfasındaki değiştirici tuş çipleri (⌘, ⌥, ⌃, ⇧) */
+.h5-mod-chip {
+  padding: 5px 10px;
+  border-radius: 9px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 620;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    color var(--dur-base) var(--ease-out);
+}
+
+.h5-mod-chip:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.h5-mod-chip:has(input:checked) {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-color: color-mix(in srgb, var(--accent) 46%, transparent);
+  color: var(--accent);
+}
+
+.h5-mod-chip input[type="checkbox"] {
+  accent-color: var(--accent);
+  margin: 0;
+  inline-size: 14px;
+  block-size: 14px;
+  cursor: pointer;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Metrik Kutuları (Canlı test & Güç ve pil)                                  */
+/* -------------------------------------------------------------------------- */
+
+.h4-metrics-4 > div,
+.h7-metric {
+  padding: 13px 14px;
+  border-radius: var(--radius-inner);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 var(--specular);
+}
+
+.h4-metric-val,
+.h7-metric-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 23px;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.h4-press-big {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 48px;
+  font-weight: 720;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  text-shadow: 0 0 28px var(--accent-glow);
+}
+
+.h4-adc-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 21px;
+  font-weight: 680;
+  color: var(--text);
+}
+
+/* İlerleme Çubukları */
+.h4-progress {
+  block-size: 9px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+}
+
+.h4-progress-fill {
+  background: linear-gradient(90deg, var(--accent-strong) 0%, var(--accent) 100%);
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.h4-progress-mark {
+  background: var(--warn);
+  inline-size: 2.5px;
+  box-shadow: 0 0 8px color-mix(in srgb, var(--warn) 65%, transparent);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Boş / Bağlı Değil Durumları                                                */
+/* -------------------------------------------------------------------------- */
+
+.studio-empty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-inner);
+  background: var(--surface-subtle);
+  border: 1px dashed var(--border-strong);
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.studio-empty-icon {
+  inline-size: 32px;
+  block-size: 32px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.studio-empty-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+.studio-empty-text strong {
+  font-size: 12.5px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.studio-empty-text span,
+.studio-empty-text p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.h4-chart-empty {
+  background: color-mix(in srgb, var(--surface-inset) 70%, transparent);
+  border: 1px dashed var(--border-strong);
+  backdrop-filter: blur(8px);
+  gap: 7px;
+  padding: 16px;
+}
+
+.h4-chart-empty-icon {
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--accent);
+}
+
+/* -------------------------------------------------------------------------- */
+/* 3B Sahne, 2B KeyPad, Joystick Radar, Hall Kapsül & Renk Örnekleri          */
+/* -------------------------------------------------------------------------- */
+
+.h4-viewport,
+.h5-model-box {
+  background: var(--stage-bg);
+  border: 1px solid var(--border-strong);
+  box-shadow: inset 0 1px 0 var(--specular), inset 0 -20px 38px rgba(0, 0, 0, 0.34);
+}
+
+.h4-keypad,
+.h5-pad-shell {
+  background: linear-gradient(155deg, #272f2d 0%, #121716 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.h4-key-btn,
+.h5-keybtn {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    background var(--dur-base) var(--ease-out);
+}
+
+.h5-keybtn:hover:not(.selected) {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 55%, #ffffff);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.32);
+}
+
+.h5-keybtn.selected {
+  box-shadow: 0 0 0 2px var(--accent), 0 0 18px -2px var(--accent-glow);
+}
+
+/* BLE Slot Kartları */
+.h4-ble-slot {
+  padding: 13px 14px;
+  border-radius: var(--radius-inner);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 var(--specular);
+  transition: border-color var(--dur-base) var(--ease-out), background-color var(--dur-base) var(--ease-out);
+}
+
+.h4-ble-slot:hover {
+  border-color: var(--border-strong);
+}
+
+.h4-ble-slot.is-active-slot {
+  border-color: color-mix(in srgb, var(--accent) 48%, transparent);
+  background: color-mix(in srgb, var(--accent) 9%, var(--surface-subtle));
+}
+
+/* Tanılama & Oturum Satırları */
+.h4-diag-cell {
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  transition: border-color var(--dur-base) var(--ease-out), background-color var(--dur-base) var(--ease-out);
+}
+
+.h4-diag-cell:hover {
+  border-color: var(--border-strong);
+}
+
+.h4-diag-cell.is-selected {
+  background: color-mix(in srgb, var(--accent) 9%, var(--surface-subtle));
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+.h4-diag-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.h4-session-row {
+  padding: 10px 13px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+/* Hazır Profil Kartları */
+.h5-preset-card {
+  position: relative;
+  padding: 12px 13px;
+  border-radius: var(--radius-inner);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 var(--specular);
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    box-shadow var(--dur-base) var(--ease-out);
+}
+
+.h5-preset-card:hover:not(:disabled):not(.active) {
+  transform: translateY(-1px);
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+
+.h5-preset-card.active {
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--accent) 18%, transparent) 0%,
+    color-mix(in srgb, var(--accent) 7%, transparent) 100%
+  );
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  box-shadow: 0 8px 20px -10px var(--accent-glow), inset 0 1px 0 var(--specular);
+}
+
+.h5-preview-cell {
+  font-size: 11px;
+  font-weight: 560;
+  padding: 7px 6px;
+  border-radius: 9px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+}
+
+/* Oyun Profili Radar Sahnesi & Uyarı Callout */
+.h5-joy-stage {
+  block-size: 214px;
+  border-radius: 16px;
+  background: var(--stage-bg);
+  border: 1px solid var(--border-strong);
+  box-shadow: inset 0 1px 0 var(--specular), inset 0 0 36px rgba(0, 0, 0, 0.42);
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.h5-joy-ring-outer {
+  inline-size: 152px;
+  block-size: 152px;
+  border-radius: 50%;
+  border: 1px solid rgba(166, 240, 202, 0.22);
+  box-shadow: 0 0 24px rgba(166, 240, 202, 0.06);
+  position: absolute;
+}
+
+.h5-joy-ring-inner {
+  inline-size: 92px;
+  block-size: 92px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.16);
+  position: absolute;
+}
+
+.h5-joy-axis-v {
+  inline-size: 1px;
+  block-size: 168px;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.16), transparent);
+  position: absolute;
+}
+
+.h5-joy-axis-h {
+  inline-size: 168px;
+  block-size: 1px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.16), transparent);
+  position: absolute;
+}
+
+.h5-joy-dot {
+  inline-size: 38px;
+  block-size: 38px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(166, 240, 202, 0.34) 0%, rgba(166, 240, 202, 0.06) 72%);
+  border: 1px solid rgba(166, 240, 202, 0.32);
+  display: grid;
+  place-items: center;
+  transition: transform 60ms linear;
+}
+
+.h5-joy-dot-core {
+  inline-size: 12px;
+  block-size: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+
+.h5-joy-status {
+  font-size: 21px;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+
+.h5-joy-metric {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  color: var(--muted);
+  margin-block-start: 3px;
+}
+
+.h5-callout-warn {
+  padding: 14px 16px;
+  border-radius: var(--radius-inner);
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  display: grid;
+  gap: 8px;
+}
+
+.h5-callout-warn strong {
+  font-size: 13px;
+  color: var(--warn);
+}
+
+/* Hall Ayarları Kapsülü */
+.h6-preview-stage {
+  padding: 18px 14px;
+  border-radius: 16px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 var(--specular);
+}
+
+.h6-capsule-track {
+  position: relative;
+  inline-size: 32px;
+  block-size: 180px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-inset);
+  border: 1px solid var(--border-strong);
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.h6-capsule-fill {
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--accent) 28%, transparent) 0%,
+    var(--accent-strong) 65%,
+    var(--accent) 100%
+  );
+  box-shadow: 0 0 16px var(--accent-glow);
+}
+
+.h6-preview-pct {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 44px;
+  font-weight: 720;
+  letter-spacing: -0.03em;
+  color: var(--text);
+}
+
+.h6-preview-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  inline-size: fit-content;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.h6-preview-status.above {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
+  color: var(--accent);
+}
+
+.h6-preview-status.below {
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+
+/* Aydınlatma Renk Örnekleri ve Hex Etiketi */
+.h5-hex-pill {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 660;
+  padding: 4px 9px;
+  border-radius: 8px;
+  background: var(--surface-inset);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.h5-color-input {
+  inline-size: 34px;
+  block-size: 28px;
+  padding: 2px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-inset);
+  cursor: pointer;
+}
+
+.h5-swatch {
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28), inset 0 1px 2px rgba(255, 255, 255, 0.35);
+  transition: transform var(--dur-fast) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+
+.h5-swatch:hover {
+  transform: scale(1.12);
+}
+
+.h5-swatch.active {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  box-shadow: 0 0 14px var(--accent-glow);
+}
+
+.h5-custom-swatch-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 6px 3px 4px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.h5-swatch-del {
+  min-block-size: 20px;
+  inline-size: 20px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* Güç ve Pil — Planlanan Sistem & Pil Bildirimleri */
+.h7-mode-callout {
+  background: linear-gradient(
+    155deg,
+    color-mix(in srgb, var(--accent) 12%, transparent) 0%,
+    color-mix(in srgb, var(--accent) 4%, transparent) 100%
+  );
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent);
+  box-shadow: inset 0 1px 0 var(--specular);
+}
+
+.h7-battery-item {
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+
+.h7-battery-pct {
+  color: var(--accent);
+}
+
+.h7-battery-item[data-level="25"] .h7-battery-pct,
+.h7-battery-item[data-level="15"] .h7-battery-pct {
+  color: var(--warn);
+}
+
+.h7-battery-item[data-level="5"] .h7-battery-pct {
+  color: var(--danger);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Forced Colors (Yüksek Kontrast) Desteği                                    */
+/* -------------------------------------------------------------------------- */
+
+@media (forced-colors: active) {
+  .h4-card,
+  .h5-card,
+  .h4-btn,
+  .h5-btn,
+  .h4-seg,
+  .h5-segmented,
+  .h7-segmented,
+  .h4-badge,
+  .h5-badge,
+  .h7-state-tag,
+  .h4-metrics-4 > div,
+  .h7-metric,
+  .h4-ble-slot,
+  .h4-diag-cell,
+  .h5-preset-card,
+  .studio-empty,
+  .h5-warn,
+  .h5-callout-warn,
+  .h4-switch input[type="checkbox"],
+  .h5-check:not(.h5-mod-chip) input[type="checkbox"] {
+    border: 1px solid CanvasText;
+    box-shadow: none;
+    background: Canvas;
+    color: CanvasText;
+  }
+
+  .h4-seg button.is-active,
+  .h5-seg-btn.active,
+  .h7-seg-btn.active,
+  .h4-btn.is-primary,
+  .h5-btn.primary,
+  .h4-switch input[type="checkbox"]:checked::after,
+  .h5-check:not(.h5-mod-chip) input[type="checkbox"]:checked::after {
+    background: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+  }
+}

@@ -1,0 +1,570 @@
+{
+ "_doc": "LCSC sayfasindan dogrulanmis parcalar (WebFetch, 2026-11-13)",
+ "parts": {
+  "C42381469": {
+   "mpn": "CH585M",
+   "mfr": "WCH",
+   "desc": "QFN-48-EP(5x5)",
+   "url": "https://www.lcsc.com/product-detail/C42381469.html"
+  },
+  "C55155770": {
+   "mpn": "SEAM SMD3225 32MHZ 12PF 10PPM",
+   "mfr": "CIJIN",
+   "desc": "SMD3225-4P",
+   "url": "https://www.lcsc.com/product-detail/C55155770.html"
+  },
+  "C7462229": {
+   "mpn": "CM8V-T1A-32.768KHZ-12.5PF-20PPM-TA-QA",
+   "mfr": "Micro Crystal",
+   "desc": "SMD2012-2P",
+   "url": "https://www.lcsc.com/product-detail/C7462229.html"
+  },
+  "C841192": {
+   "mpn": "RT9080-33GJ5",
+   "mfr": "RICHTEK",
+   "desc": "TSOT-23-5",
+   "url": "https://www.lcsc.com/product-detail/C841192.html"
+  },
+  "C80670": {
+   "mpn": "LP5907MFX-3.3/NOPB",
+   "mfr": "TI",
+   "desc": "SOT-23-5",
+   "url": "https://www.lcsc.com/product-detail/C80670.html"
+  },
+  "C165948": {
+   "mpn": "TYPE-C-31-M-12",
+   "mfr": "Korean Hroparts Elec",
+   "desc": "USB-C 16P SMD",
+   "url": "https://www.lcsc.com/product-detail/C165948.html"
+  },
+  "C136657": {
+   "mpn": "SM05B-SRSS-TB(LF)(SN)",
+   "mfr": "JST",
+   "desc": "SMD 5P 1mm R/A",
+   "url": "https://www.lcsc.com/product-detail/C136657.html"
+  },
+  "C919459": {
+   "mpn": "TPS61023DRLR",
+   "mfr": "TI",
+   "desc": "SOT-563",
+   "url": "https://www.lcsc.com/product-detail/C919459.html"
+  },
+  "C2763848": {
+   "mpn": "BQ25300RTER",
+   "mfr": "TI",
+   "desc": "QFN-16-EP(3x3)",
+   "url": "https://www.lcsc.com/product-detail/C2763848.html"
+  },
+  "C351410": {
+   "mpn": "DW01A",
+   "mfr": "PUOLOP",
+   "desc": "SOT-23-6L",
+   "url": "https://www.lcsc.com/product-detail/C351410.html"
+  },
+  "C20917": {
+   "mpn": "AO3400A",
+   "mfr": "AOS",
+   "desc": "SOT-23",
+   "url": "https://www.lcsc.com/product-detail/C20917.html"
+  },
+  "C15127": {
+   "mpn": "AO3401A",
+   "mfr": "AOS",
+   "desc": "SOT-23",
+   "url": "https://www.lcsc.com/product-detail/C15127.html"
+  },
+  "C7519": {
+   "mpn": "USBLC6-2SC6",
+   "mfr": "ST",
+   "desc": "SOT-23-6L",
+   "url": "https://www.lcsc.com/product-detail/C7519.html"
+  },
+  "C43420": {
+   "mpn": "SN74HC165PWR",
+   "mfr": "TI",
+   "desc": "TSSOP-16",
+   "url": "https://www.lcsc.com/product-detail/C43420.html"
+  },
+  "C350557": {
+   "mpn": "SN74AHCT1G125DCKR",
+   "mfr": "TI",
+   "desc": "SC-70-5",
+   "url": "https://www.lcsc.com/product-detail/C350557.html"
+  },
+  "C266123": {
+   "mpn": "DRV5055A4QDBZR",
+   "mfr": "TI",
+   "desc": "SOT-23",
+   "url": "https://www.lcsc.com/product-detail/C266123.html"
+  },
+  "C146312": {
+   "mpn": "TCS40DLR,LF",
+   "mfr": "TOSHIBA",
+   "desc": "SOT-23",
+   "url": "https://www.lcsc.com/product-detail/C146312.html"
+  },
+  "C83936": {
+   "mpn": "BAT54A-HAF",
+   "mfr": "ST(Semtech)",
+   "desc": "SOT-23",
+   "url": "https://www.lcsc.com/product-detail/C83936.html"
+  },
+  "C8598": {
+   "mpn": "B5819W SL",
+   "mfr": "JSCJ",
+   "desc": "SOD-123",
+   "url": "https://www.lcsc.com/product-detail/C8598.html"
+  },
+  "C916997": {
+   "mpn": "BAT54WS",
+   "mfr": "JSMSEMI",
+   "desc": "SOD-323",
+   "url": "https://www.lcsc.com/product-detail/C916997.html"
+  },
+  "C221675": {
+   "mpn": "KMR211GLFS",
+   "mfr": "C&K",
+   "desc": "SMD tactile 4.2x2.8",
+   "url": "https://www.lcsc.com/product-detail/C221675.html"
+  },
+  "C19184204": {
+   "mpn": "SH1.0-5P-200-D-A",
+   "mfr": "XYECONN",
+   "desc": "JST SH 5P 200mm tek uclu kablo",
+   "url": "https://www.lcsc.com/product-detail/C19184204.html"
+  },
+  "C268102": {
+   "mpn": "SHR-05V-S-B",
+   "mfr": "JST",
+   "desc": "SH 5P housing",
+   "url": "https://www.lcsc.com/product-detail/C268102.html"
+  },
+  "C263995": {
+   "mpn": "SSH-003T-P0.2-H",
+   "mfr": "JST",
+   "desc": "SH crimp terminal 28-32AWG",
+   "url": "https://www.lcsc.com/product-detail/C263995.html"
+  },
+  "C25804": {
+   "mpn": "0603WAF1002T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 10k 1% 100mW",
+   "url": "https://www.lcsc.com/product-detail/C25804.html"
+  },
+  "C21190": {
+   "mpn": "0603WAF1001T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 1k 1%",
+   "url": "https://www.lcsc.com/product-detail/C21190.html"
+  },
+  "C25803": {
+   "mpn": "0603WAF1003T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 100k 1%",
+   "url": "https://www.lcsc.com/product-detail/C25803.html"
+  },
+  "C25819": {
+   "mpn": "0603WAF4702T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 47k 1%",
+   "url": "https://www.lcsc.com/product-detail/C25819.html"
+  },
+  "C22775": {
+   "mpn": "0603WAF1000T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 100R 1%",
+   "url": "https://www.lcsc.com/product-detail/C22775.html"
+  },
+  "C23186": {
+   "mpn": "0603WAF5101T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 5.1k 1%",
+   "url": "https://www.lcsc.com/product-detail/C23186.html"
+  },
+  "C4184": {
+   "mpn": "0603WAF2002T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 20k 1%",
+   "url": "https://www.lcsc.com/product-detail/C4184.html"
+  },
+  "C22843": {
+   "mpn": "0603WAF1501T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 1.5k 1%",
+   "url": "https://www.lcsc.com/product-detail/C22843.html"
+  },
+  "C22966": {
+   "mpn": "0603WAF2700T5E",
+   "mfr": "UNI-ROYAL",
+   "desc": "0603 270R 1%",
+   "url": "https://www.lcsc.com/product-detail/C22966.html"
+  },
+  "C17168": {
+   "mpn": "0402WGF0000TCE",
+   "mfr": "UNI-ROYAL",
+   "desc": "0402 0R",
+   "url": "https://www.lcsc.com/product-detail/C17168.html"
+  },
+  "C25741": {
+   "mpn": "0402WGF1003TCE",
+   "mfr": "UNI-ROYAL",
+   "desc": "0402 100k 1%",
+   "url": "https://www.lcsc.com/product-detail/C25741.html"
+  },
+  "C26083": {
+   "mpn": "0402WGF1004TCE",
+   "mfr": "UNI-ROYAL",
+   "desc": "0402 1M 1%",
+   "url": "https://www.lcsc.com/product-detail/C26083.html"
+  },
+  "C25764": {
+   "mpn": "0402WGF2003TCE",
+   "mfr": "UNI-ROYAL",
+   "desc": "0402 200k 1%",
+   "url": "https://www.lcsc.com/product-detail/C25764.html"
+  },
+  "C25790": {
+   "mpn": "0402WGF4703TCE",
+   "mfr": "UNI-ROYAL",
+   "desc": "0402 470k 1%",
+   "url": "https://www.lcsc.com/product-detail/C25790.html"
+  },
+  "C14663": {
+   "mpn": "CC0603KRX7R9BB104",
+   "mfr": "YAGEO",
+   "desc": "0603 100nF 10% 50V X7R",
+   "url": "https://www.lcsc.com/product-detail/C14663.html"
+  },
+  "C1525": {
+   "mpn": "CL05B104KO5NNNC",
+   "mfr": "Samsung",
+   "desc": "0402 100nF 10% 16V X7R",
+   "url": "https://www.lcsc.com/product-detail/C1525.html"
+  },
+  "C57112": {
+   "mpn": "0603B103K500NT",
+   "mfr": "FH",
+   "desc": "0603 10nF 10% 50V X7R",
+   "url": "https://www.lcsc.com/product-detail/C57112.html"
+  },
+  "C1524": {
+   "mpn": "0402B103K500NT",
+   "mfr": "FH",
+   "desc": "0402 10nF 10% 50V X7R",
+   "url": "https://www.lcsc.com/product-detail/C1524.html"
+  },
+  "C15849": {
+   "mpn": "CL10A105KB8NNNC",
+   "mfr": "Samsung",
+   "desc": "0603 1uF 10% 50V X5R",
+   "url": "https://www.lcsc.com/product-detail/C15849.html"
+  },
+  "C23630": {
+   "mpn": "CL10A225KO8NNNC",
+   "mfr": "Samsung",
+   "desc": "0603 2.2uF 10% 16V X5R",
+   "url": "https://www.lcsc.com/product-detail/C23630.html"
+  },
+  "C19702": {
+   "mpn": "CL10A106KP8NNNC",
+   "mfr": "Samsung",
+   "desc": "0603 10uF 10% 10V X5R",
+   "url": "https://www.lcsc.com/product-detail/C19702.html"
+  },
+  "C59461": {
+   "mpn": "CL10A226MQ8NRNC",
+   "mfr": "Samsung",
+   "desc": "0603 22uF 20% 6.3V X5R",
+   "url": "https://www.lcsc.com/product-detail/C59461.html"
+  },
+  "C1622": {
+   "mpn": "CL10B473KB8NNNC",
+   "mfr": "Samsung",
+   "desc": "0603 47nF 10% 50V X7R",
+   "url": "https://www.lcsc.com/product-detail/C1622.html"
+  },
+  "C15850": {
+   "mpn": "CL21A106KAYNNNE",
+   "mfr": "Samsung",
+   "desc": "0805 10uF 10% 25V X5R",
+   "url": "https://www.lcsc.com/product-detail/C15850.html"
+  },
+  "C23733": {
+   "mpn": "CL05A475MP5NRNC",
+   "mfr": "Samsung",
+   "desc": "0402 4.7uF 20% 10V X5R",
+   "url": "https://www.lcsc.com/product-detail/C23733.html"
+  },
+  "C12530": {
+   "mpn": "CL05A225MQ5NSNC",
+   "mfr": "Samsung",
+   "desc": "0402 2.2uF 20% 6.3V X5R",
+   "url": "https://www.lcsc.com/product-detail/C12530.html"
+  },
+  "C15008": {
+   "mpn": "CL31A107MQHNNNE",
+   "mfr": "Samsung",
+   "desc": "1206 100uF 20% 6.3V X5R",
+   "url": "https://www.lcsc.com/product-detail/C15008.html"
+  }
+ },
+ "value_rules": [
+  [
+   "^CH585M",
+   "C42381469"
+  ],
+  [
+   "^CJ13-320001210A20",
+   "C55155770"
+  ],
+  [
+   "^CM8V-T1A-32\\.768",
+   "C7462229"
+  ],
+  [
+   "^RT9080-33GJ5",
+   "C841192"
+  ],
+  [
+   "^LP5907MFX-3\\.3",
+   "C80670"
+  ],
+  [
+   "^TPS61023DRLR$",
+   "C919459"
+  ],
+  [
+   "^BQ25300RTER$",
+   "C2763848"
+  ],
+  [
+   "^DW01A$",
+   "C351410"
+  ],
+  [
+   "^AO3400A$",
+   "C20917"
+  ],
+  [
+   "^AO3401A$",
+   "C15127"
+  ],
+  [
+   "^USBLC6-2SC6$",
+   "C7519"
+  ],
+  [
+   "^SN74HC165PWR$",
+   "C43420"
+  ],
+  [
+   "^SN74AHCT1G125DCKR$",
+   "C350557"
+  ],
+  [
+   "^DRV5055A4$",
+   "C266123"
+  ],
+  [
+   "^TCS40DLR$",
+   "C146312"
+  ],
+  [
+   "^BAT54A$",
+   "C83936"
+  ],
+  [
+   "^B5819W$",
+   "C8598"
+  ]
+ ],
+ "lib_rules": [
+  [
+   "USB_C_Receptacle",
+   "C165948"
+  ]
+ ],
+ "footprint_rules": [
+  [
+   "JST_SH_SM05B-SRSS",
+   "C136657"
+  ]
+ ],
+ "suggest_value": {
+  "BAT54": [
+   "C916997",
+   "BAT54WS SOD-323 (tek Schottky) - MPN birebir degil, dogrula"
+  ]
+ },
+ "suggest_footprint": [
+  [
+   "SW_Push_1P1T_NO_CK_KMR2",
+   "C221675",
+   "C&K KMR211GLFS (KMR2 ailesi) - tus modeli secilmeli"
+  ]
+ ],
+ "passives": [
+  [
+   "R",
+   "0603",
+   "10k",
+   "C25804"
+  ],
+  [
+   "R",
+   "0603",
+   "1k",
+   "C21190"
+  ],
+  [
+   "R",
+   "0603",
+   "100k",
+   "C25803"
+  ],
+  [
+   "R",
+   "0603",
+   "47k",
+   "C25819"
+  ],
+  [
+   "R",
+   "0603",
+   "100",
+   "C22775"
+  ],
+  [
+   "R",
+   "0603",
+   "5.1k",
+   "C23186"
+  ],
+  [
+   "R",
+   "0603",
+   "20k",
+   "C4184"
+  ],
+  [
+   "R",
+   "0603",
+   "1.5k",
+   "C22843"
+  ],
+  [
+   "R",
+   "0603",
+   "270",
+   "C22966"
+  ],
+  [
+   "R",
+   "0402",
+   "0",
+   "C17168"
+  ],
+  [
+   "R",
+   "0402",
+   "100k",
+   "C25741"
+  ],
+  [
+   "R",
+   "0402",
+   "1M",
+   "C26083"
+  ],
+  [
+   "R",
+   "0402",
+   "200k",
+   "C25764"
+  ],
+  [
+   "R",
+   "0402",
+   "470k",
+   "C25790"
+  ],
+  [
+   "C",
+   "0603",
+   "100n",
+   "C14663"
+  ],
+  [
+   "C",
+   "0402",
+   "100n",
+   "C1525"
+  ],
+  [
+   "C",
+   "0603",
+   "10n",
+   "C57112"
+  ],
+  [
+   "C",
+   "0402",
+   "10n",
+   "C1524"
+  ],
+  [
+   "C",
+   "0603",
+   "1u",
+   "C15849"
+  ],
+  [
+   "C",
+   "0603",
+   "2.2u",
+   "C23630"
+  ],
+  [
+   "C",
+   "0603",
+   "10u",
+   "C19702"
+  ],
+  [
+   "C",
+   "0603",
+   "22u",
+   "C59461"
+  ],
+  [
+   "C",
+   "0603",
+   "47n",
+   "C1622"
+  ],
+  [
+   "C",
+   "0805",
+   "10u",
+   "C15850"
+  ],
+  [
+   "C",
+   "0402",
+   "4.7u",
+   "C23733"
+  ],
+  [
+   "C",
+   "0402",
+   "2.2u",
+   "C12530"
+  ],
+  [
+   "C",
+   "1206",
+   "100u",
+   "C15008"
+  ]
+ ]
+}
