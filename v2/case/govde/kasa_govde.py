@@ -1,5 +1,5 @@
 # Wireless HE Macropad v2 — kasa (alt + üst kapak), switch plakası, encoder/düğme/pil montajı.
-# Çalıştır:  /Applications/Blender.app/Contents/MacOS/Blender -b ref/kasa_baslangic.blend --python kasa_fable.py
+# Çalıştır:  /Applications/Blender.app/Contents/MacOS/Blender -b ref/kasa_baslangic.blend --python kasa_govde.py
 # Koordinat: (0,0,0) = klavye kartının sol alt köşesi, kart ALT yüzü; +Y = USB-C tarafı; 1 BU = 1 mm.
 # ÖLÇÜLER v2 kartından, GÖRÜNÜŞ v1'den (düz levha gövde, yuvarlatılmış kenarlar, 12 tuşa tek pencere,
 # katman tuşuna ayrı pencere + yanında 4 yatay LED yarığı, sağ üstte gömülü düğme, pil sağda boyuna).
@@ -107,12 +107,12 @@ for c in bpy.data.collections:
     if c.name.startswith("REFERANS"):
         for o in c.objects: o.hide_set(True); o.hide_render = True
 
-C_KASA = coll("KASA (fable)", color='COLOR_02')
-C_PLATE = coll("PLAKA (fable)", color='COLOR_07')
+C_KASA = coll("KASA (govde)", color='COLOR_02')
+C_PLATE = coll("PLAKA (govde)", color='COLOR_07')
 C_ENC = coll("ENCODER + DUGME", color='COLOR_06')
 C_BAT = coll("PIL 18650", color='COLOR_03')
 C_VIS = coll("GORSEL (kapak, switch, kablo)", color='COLOR_08')
-C_CHK = coll("KONTROL HACIMLERI (fable)", color='COLOR_01')
+C_CHK = coll("KONTROL HACIMLERI (govde)", color='COLOR_01')
 
 M_CASE = mat("kasa_PLA", (0.82, 0.82, 0.80, 1), rough=0.55)
 M_CASE2 = mat("kasa_alt_PLA", (0.80, 0.80, 0.78, 1), rough=0.55)

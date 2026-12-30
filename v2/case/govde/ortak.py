@@ -1,5 +1,5 @@
 # Ortak geometri yardımcıları (Blender bpy/bmesh). Birim: mm (1 BU = 1 mm, scale_length 0.001).
-# kasa_fable.py, dogrula.py ve render.py tarafından içe aktarılır.
+# kasa_govde.py, dogrula.py ve render.py tarafından içe aktarılır.
 import bpy, bmesh, math
 from mathutils import Vector
 

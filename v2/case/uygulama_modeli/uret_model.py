@@ -1,5 +1,5 @@
-# Uygulama 3D modeli: rev3 kasa (v2/case/fable/kasa_v2.blend) + v2 kart -> Web Studio GLB + Mac USDZ.
-# Çalıştır: /Applications/Blender.app/Contents/MacOS/Blender -b v2/case/fable/kasa_v2.blend --python v2/case/uygulama_modeli/uret_model.py
+# Uygulama 3D modeli: rev3 kasa (v2/case/govde/kasa_v2.blend) + v2 kart -> Web Studio GLB + Mac USDZ.
+# Çalıştır: /Applications/Blender.app/Contents/MacOS/Blender -b v2/case/govde/kasa_v2.blend --python v2/case/uygulama_modeli/uret_model.py
 # Kaynak .blend DEĞİŞMEZ (kaydedilmez); çıktı ayrı dosyalara yazılır.
 #
 # Uygulamaların beklediği adlar (Model3D.swift / v2/studio/js/model3d.js):
@@ -238,7 +238,7 @@ for o in list(bpy.data.objects):
         pts = [o.matrix_world @ Vector(v) for v in o.bound_box]
         hedef = sum(pts, Vector()) / 8
         bpy.data.objects.remove(o, do_unlink=True)
-        V1_BLEND = os.path.join(ROOT, "case", "fable", "ref", "macropadv1_kopya.blend")
+        V1_BLEND = os.path.join(ROOT, "case", "govde", "ref", "macropadv1_kopya.blend")
         with bpy.data.libraries.load(V1_BLEND, link=False) as (src, dst):
             dst.objects = ["18650 Li-ion battery"]
         pil = dst.objects[0]; sc.collection.objects.link(pil); pil.name = "Battery_18650"

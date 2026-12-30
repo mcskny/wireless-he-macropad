@@ -4,9 +4,8 @@
 | Dosya | Ne | Fusion'da |
 |---|---|---|
 | `klavye_karti.step` | **Sadece klavye kartı** (dongle ve mouse bite yok), parçalarıyla, 17.11.2026 son KiCad kaydından | Insert → Insert Mesh/CAD → Upload; ya da Dosya → Aç |
-| `kart_J4_altta.step` | Astra'nın kullandığı kart montajı (J4 alt yüze çevrilmiş) | Referans |
+| `kart_J4_altta.step` | Kart montajı (J4 alt yüze çevrilmiş) | Referans |
 | `kart_kenar_ve_parcalar.dxf` | Kart dış hattı (Edge.Cuts) + parça çizimleri (F.Fab), mm | Sketch → Insert DXF |
-| `referans_plate_astra.dxf` | Astra'nın plate'i (12 × 14 mm kesik, Reset U çentiği) | İstersen başlangıç |
 
 **Orijin:** `klavye_karti.step`'te (0,0) = klavye kartının **sol alt köşesi** (Edge.Cuts), +X sağa, +Y yukarı (USB-C tarafı), Z=0 kartın alt yüzü, kart üstü Z=1,6.
 
@@ -30,7 +29,7 @@
 
 Tam liste: `../../hardware/production/konumlar_tum.csv` (KiCad koordinatı; dönüşüm X = x − 68,604, Y = 163,03 − y).
 
-## Ölçerek bulunan sınırlar (Astra)
+## Ölçerek bulunan sınırlar
 - Tuş kapağı ~18,0 ± 0,2 mm → kapak ile duvar arası **≥ 1,5 mm** (14 mm kesik kenarından duvara ≥ 3,6 mm).
 - Plate alt yüzü kart üstünden **~3,5 mm** yukarıda (switch belirler; gerçek switch ile teyit et). Plate 1,5 mm Al.
 - Switch plate üstünde ~4,8 mm, kapak tabanı ~5 mm, kapak yüksekliği ~6 mm (Splite).

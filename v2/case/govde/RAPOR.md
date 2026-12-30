@@ -1,6 +1,6 @@
-# Macropad v2 kasası (fable): rapor
+# Macropad v2 kasası: rapor
 
-17.11.2026. Klasör: `v2/case/fable/`. Tüm ölçüler mm. Koordinat sistemi kart koordinatıdır: (0,0,0) kartın sol alt köşesi ve alt yüzü, +Y USB-C tarafı.
+17.11.2026. Klasör: `v2/case/govde/`. Tüm ölçüler mm. Koordinat sistemi kart koordinatıdır: (0,0,0) kartın sol alt köşesi ve alt yüzü, +Y USB-C tarafı.
 
 ## 0. Ne değişti (rev 3: kart sahibinin rev 2 geri bildirimi)
 - **Kapak–duvar boşluğu her yanda 0,8 mm** (eski 1,5 mm kuralı kaldırıldı).
@@ -24,7 +24,7 @@
 - **Yeni önizleme:** `20_ustten_onden_izometrik.png`, kart sahibinin baktığı açıya benzer.
 
 ## 0b. Rev 2 (LED taşıma + SW2 koordinat düzeltmesi)
-Kaynak: `kasa/led_tasima/RAPOR.md`. Yeni başlangıç dosyası ve GLB kullanıldı (kopya: `ref/kasa_baslangic.blend`). Önceki betik `ref/kasa_fable_led_tasima_oncesi.py` olarak saklandı.
+Kaynak: `kasa/led_tasima/RAPOR.md`. Yeni başlangıç dosyası ve GLB kullanıldı (kopya: `ref/kasa_baslangic.blend`). Önceki betik `ref/kasa_govde_led_tasima_oncesi.py` olarak saklandı.
 
 - **SW2 merkezi düzeltildi:** (14,656; 95,51) → **(12,116; 90,43)**. Eski değer ayak izinin orijiniydi (pim 1), anahtarın merkezi değil. Gerçek merkez Ø4 orta delik ve MX3 ile aynı sütunda.
   - Pencere, kapak + pay sınırından 0,3 mm büyük, çentiksiz düz bir dikdörtgen: x 1,22–23,02, y 79,53–101,33, köşeler R1.
@@ -54,7 +54,7 @@ Kaynak: `kasa/led_tasima/RAPOR.md`. Yeni başlangıç dosyası ve GLB kullanıld
   - Plaka DXF'i 13 kapalı kontur içeriyor ve yalnız LINE ve ARC varlıklarından oluşuyor (`plaka_dogrulama.json`).
 - Model tamamen betikle yeniden üretilir:
   ```
-  Blender -b ref/kasa_baslangic.blend --python kasa_fable.py
+  Blender -b ref/kasa_baslangic.blend --python kasa_govde.py
   Blender -b kasa_v2.blend --python dogrula.py
   Blender -b kasa_v2.blend --python render.py -- son
   ../.venv/bin/python plaka_dxf.py
@@ -64,13 +64,13 @@ Kaynak: `kasa/led_tasima/RAPOR.md`. Yeni başlangıç dosyası ve GLB kullanıld
 ## 2. Dosyalar
 | Dosya | İçerik |
 |---|---|
-| `kasa_v2.blend` | Koleksiyonlar: KART, KASA (fable), PLAKA, ENCODER + DUGME, PIL 18650, GORSEL (tuş kapağı, switch, kablo yolu), KONTROL HACIMLERI |
+| `kasa_v2.blend` | Koleksiyonlar: KART, KASA (govde), PLAKA, ENCODER + DUGME, PIL 18650, GORSEL (tuş kapağı, switch, kablo yolu), KONTROL HACIMLERI |
 | `ust_kapak.stl` | Baskı yönünde: üst yüzü tablada, ters çevrilmiş |
 | `alt_kapak.stl` | Baskı yönünde: tabanı tablada |
 | `led_tipa_x4.stl` | İsteğe bağlı şeffaf ya da beyaz PETG yarık tıpaları (4 adet) |
 | `switch_plate.dxf` / `.stl` / `.step` | 1,5 mm alüminyum plaka. DXF kart koordinatında; plakanın sol alt köşesi (0,0; −2,0) |
 | `onizleme/*.png` | 01–10 genel görünüş, üstten, patlatılmış ve iç yerleşim; 11–16 kesitler (turuncu kesit yüzeyi kasa, mavi parça); 17 v1–v2 karşılaştırması; 18–19 LED bölgesi yakın üstten |
-| `kasa_fable.py`, `ortak.py`, `dogrula.py`, `render.py`, `karsilastir.py`, `plaka_dxf.py` | Model, doğrulama, görsel ve plaka betikleri |
+| `kasa_govde.py`, `ortak.py`, `dogrula.py`, `render.py`, `karsilastir.py`, `plaka_dxf.py` | Model, doğrulama, görsel ve plaka betikleri |
 | `parametreler.json`, `dogrulama.json/.txt`, `stl_denetim.json`, `plaka_dogrulama.json` | Ölçüm çıktıları |
 | `ref/` | v1 ve başlangıç dosyasının kopyaları, veri sayfaları. Orijinal dosyalara dokunulmadı |
 

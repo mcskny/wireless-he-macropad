@@ -58,7 +58,7 @@ def shot(name, loc, tgt, lens=55, ortho=None):
     sc.render.filepath = os.path.join(OUT, name); bpy.ops.render.render(write_still=True)
 
 KART = "KART (dokunma)"
-ALL = ["KASA (fable)", "PLAKA (fable)", "ENCODER + DUGME", "PIL 18650", "GORSEL (kapak, switch, kablo)", KART]
+ALL = ["KASA (govde)", "PLAKA (govde)", "ENCODER + DUGME", "PIL 18650", "GORSEL (kapak, switch, kablo)", KART]
 C = (44, 52, 4)
 for o in bpy.data.objects:
     if o.name.startswith("led_tipa"): o.hide_render = True
@@ -75,12 +75,12 @@ shot("03_ustten.png", (44, 52, 400), (44, 52, 0), ortho=135)
 shot("04_onden.png", (44, -400, 6), (44, 0, 6), ortho=110)
 shot("05_sagdan.png", (400, 52, 6), (0, 52, 6), ortho=135)
 # 4) üst kapaksız (iç yerleşim)
-show_only([c for c in ALL if c != "KASA (fable)"] + ["alt_kapak"])
+show_only([c for c in ALL if c != "KASA (govde)"] + ["alt_kapak"])
 shot("06_ic_yerlesim.png", (190, -150, 210), C, lens=60)
 show_only(["alt_kapak", "PIL 18650", "ENCODER + DUGME"])
 shot("07_alt_kapak_pil.png", (180, -120, 200), C, lens=55)
 # 5) patlatılmış
-offs = {"ust_kapak": 60, "ENCODER + DUGME": 75, "PLAKA (fable)": 30, "GORSEL (kapak, switch, kablo)": 30, KART: 12, "PIL 18650": 0}
+offs = {"ust_kapak": 60, "ENCODER + DUGME": 75, "PLAKA (govde)": 30, "GORSEL (kapak, switch, kablo)": 30, KART: 12, "PIL 18650": 0}
 moved = []
 def move(key, dz):
     c = bpy.data.collections.get(key)

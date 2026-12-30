@@ -2,7 +2,7 @@
 
 Rev3 kasa + v2 klavye kartı, v1 uygulama renkleriyle. Web Studio ve Mac uygulaması bu modeli kullanıyor.
 
-- Üret: `/Applications/Blender.app/Contents/MacOS/Blender -b v2/case/fable/kasa_v2.blend --python v2/case/uygulama_modeli/uret_model.py`
+- Üret: `/Applications/Blender.app/Contents/MacOS/Blender -b v2/case/govde/kasa_v2.blend --python v2/case/uygulama_modeli/uret_model.py`
   (kaynak .blend değişmez) → `macropad_v2.glb`, `macropad_v2.usdz`, `macropad_v2_uygulama.blend`, `olculer.json`
 - Kur: web için `./web_glb_sikistir.sh` (dedup + Draco; `macropad_v2.glb` 10 MB → `v2/studio/assets/macropad.glb` ~1,9 MB, düğüm/malzeme adları korunur); `macropad_v2.usdz` → `…/examples/macropad_12_idf/mac_app/assets/macropad.usdz`, sonra `mac_app/build_app.sh`.
 - Kasa değişirse: önce `kasa_v2.blend`'i güncelle, sonra bu betiği yeniden çalıştır. Kapak/LED konumu değişirse uygulamalardaki LED sabitlerini (`LED_PITCH`, `LED_PLANE_Y`) `olculer.json`'a göre kontrol et.
@@ -12,7 +12,7 @@ Rev3 kasa + v2 klavye kartı, v1 uygulama renkleriyle. Web Studio ve Mac uygulam
 - Switch'ler (19.11): rev3'ün kutu switch'leri yerine v1 GLB'sindeki gerçek modeller kullanılıyor — 12 Hall switch (`MX12` grubu, kırmızı/siyah, plaka üstünden 8,81 mm aşağıdan başlar) ve katman tuşunda **Cherry MX1A** (`SW2`, PCB'ye lehimli, plakasız; PCB üstünden 3,22 mm aşağıdan başlar). Kaynak: `v1_macropad.glb.yedek`. Önizleme: `onizleme_switchler.png`.
 - PCB dokusu (19.11): `python3 v2/case/uygulama_modeli/pcb_doku.py` KiCad katmanlarından (F/B.Cu, Mask, Silkscreen) `pcb_ust.png` / `pcb_alt.png` üretir (24 px/mm, Chromium ile rasterleştirme). PCB değişirse ÖNCE bunu, sonra `uret_model.py`'yi çalıştır. Önizleme: `onizleme_pcb.png`.
 - Katman switch'i (SW2) `MX12` grubunun dışında: patlatılmış görünümde Hall switch'ler kalkar, SW2 PCB'de kalır; katman tuşu kapağı (Node1_001) kendi başına kalkar.
-- Pil (19.11): v1'deki gerçek 18650 modeli (`v2/case/fable/ref/macropadv1_kopya.blend`, dokusu paketli), 65 mm'ye ölçeklenip rev3 pil yatağına konur.
+- Pil (19.11): v1'deki gerçek 18650 modeli (`v2/case/govde/ref/macropadv1_kopya.blend`, dokusu paketli), 65 mm'ye ölçeklenip rev3 pil yatağına konur.
 - NeoPixel (19.11): `./led_glb.sh [STEP]` indirilen SK6812 5050 STEP'ini (kopya: `SK6812_5050.step`) 0,7 ölçekle (3,5 × 3,5 mm) NEO1–NEO12 footprint'lerine koyup `neopixel_ledler.glb` üretir (geçici PCB kopyası; asıl PCB'ye dokunmaz). LED'ler `Node_0`'ın parçası, PCB ile birlikte gizlenir/görünür.
 - Tam yeniden üretim sırası: `pcb_doku.py` → `led_glb.sh` → `parca_glb.sh` → `uret_model.py` → `web_glb_sikistir.sh` + USDZ kopyala → `build_app.sh`.
 - Tuş kapağı ve sap (21.11): HE_KEY_00–11 artık v1'in tuş kapağı modeli (alt z = switch altı + 12,18 mm). Hall switch'in sapı (stem) gövdeden ayrı nesne: `HallStem_XX`, `MX12` grubunda (patlatılmış görünümde switch'te kalır). Uygulamalar (Model3D.swift, model3d.js) basışta sapı kapakla aynı miktar indirir. Üst delikten görünen iç gövde gerçek switch'teki gibi siyah (v1 malzemesi).

@@ -1429,7 +1429,7 @@ dialog::backdrop {
   }
 }
 
-/* ---- 22.11 şef düzeltmeleri (Neon tasarımı sonrası görsel kontrol) ---- */
+/* ---- 22.11 görsel düzeltmeler ---- */
 /* Marka başlığı ve alt yazı tek satırda kalsın */
 .brand-title, .brand-sub { white-space: nowrap; }
 .brand-title { letter-spacing: 0.035em; }

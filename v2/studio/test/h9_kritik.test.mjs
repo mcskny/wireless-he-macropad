@@ -1,4 +1,4 @@
-// Neon incelemesindeki kritik hataların gerilemesini önler (21.11.2026).
+// İncelemede bulunan kritik hataların gerilemesini önler (21.11.2026).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createDefaultConfig, normalizeConfig } from '../js/config.js';

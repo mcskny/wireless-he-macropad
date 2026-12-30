@@ -21,7 +21,7 @@ Internal documentation, bring-up guides, case reports, and most source comments 
 | [`firmware/programlayici_s3/`](firmware/programlayici_s3/) | Seeed XIAO ESP32-S3 2-wire RVSWD programmer adaptation (`funprog`) |
 | [`firmware/ktm_deney_4x4/`](firmware/ktm_deney_4x4/) | ESP32-S3 measurement firmware and web logger for the 4×4 KTM test board |
 | [`studio/`](studio/) | Browser-based Wireless HE Studio (plain HTML + ES modules; WebHID, Web Serial, Web Bluetooth, 3D view, unit tests) |
-| [`case/`](case/) | Final 3D-printable enclosure and 1.5 mm aluminium switch plate (`fable/`), laser-cut foam DXFs (`kopuk/`), board geometry (`kart/`, `fusion_paketi/`), and Studio 3D model scripts (`uygulama_modeli/`) |
+| [`case/`](case/) | Final 3D-printable enclosure and 1.5 mm aluminium switch plate (`govde/`), laser-cut foam DXFs (`kopuk/`), board geometry (`kart/`, `fusion_paketi/`), and Studio 3D model scripts (`uygulama_modeli/`) |
 | [`docs/`](docs/) | Bring-up guide (`bringup/ILK_ACILIS.md`), digital twin plan, KTM placement scan, and PCB renders (in Turkish) |
 | [`THIRD_PARTY.md`](THIRD_PARTY.md) | Third-party code and model attribution |
 

@@ -15,7 +15,7 @@ Koordinatlar tuş merkezine göre, KiCad üst görünüşü: X sağa, Y aşağı
 | S2 | ön | −0,6; −4,4 | 26° | 1,02; 3,09 / 3,43 | riskli |
 | S3 | ön | +1,4; −4,0 | 172° | 1,41; 2,61 / 2,94 | sınırda |
 | S4 | arka (B.Cu) | 0; −3,0 (r = 3,0, kuzey... ürün Rev 2.1 güneyde) | radyal | 1,66; 2,22 | güvenli (Rev 2.1 referansı) |
-Not: ön yüz adayları macropad Rev 2.1 geometrisinde (3×4 tuş, o kartın engelleriyle) bulundu. Bu kartta yeniden doğrulanacak (model ajanı). S4 için ürünle aynı olsun diye **güney, Y = +3,0** kullanılabilir; model ajanı karar verir ve gerekçe yazar.
+Not: ön yüz adayları macropad Rev 2.1 geometrisinde (3×4 tuş, o kartın engelleriyle) bulundu. Bu kartta yeniden doğrulanacak (model). S4 için ürünle aynı olsun diye **güney, Y = +3,0** kullanılabilir; model ajanı karar verir ve gerekçe yazar.
 - Her KTM'nin 100 nF dekuplajı VDD bacağına ≤1,5 mm (aynı yüzde). Ön yüzde KTM, DRV5055 ve switch pim delikleriyle çakışmamalı (macropad taramasındaki engel kontrolü gibi).
 
 ## Elektrik

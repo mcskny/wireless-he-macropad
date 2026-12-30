@@ -14,7 +14,7 @@ if which == "v1":
         if o.name in ("Plane",): o.hide_render = True
 else:
     c = Vector((44.25, 51.75, 4.0))
-    keep = ("KASA (fable)", "PLAKA (fable)", "ENCODER + DUGME", "GORSEL (kapak, switch, kablo)")
+    keep = ("KASA (govde)", "PLAKA (govde)", "ENCODER + DUGME", "GORSEL (kapak, switch, kablo)")
     for o in bpy.data.objects:
         o.hide_render = not any(col.name in keep for col in o.users_collection) or o.name.startswith(("kablo", "led_tipa"))
 cd = bpy.data.cameras.new("c"); cam = bpy.data.objects.new("c", cd); sc.collection.objects.link(cam); sc.camera = cam

@@ -4,7 +4,7 @@
 /*
  * Macropad v2 Klavye - BLE / HAL yapilandirmasi (Adim 13)
  *
- * TEK KAYNAK KURALI (24.11 opus duzeltmesi):
+ * TEK KAYNAK KURALI (24.11 duzeltmesi):
  *   BLE/HAL/MCU.c, RTC.c, SLEEP.c kendi dizinlerindeki HAL.h -> "CONFIG.h"
  *   uzerinden SDK'nin BLE/HAL/include/CONFIG.h dosyasini gorur (GCC, tirnakli
  *   #include'da once ekleyen dosyanin dizinine bakar). Bu dosya yalniz klavye/

@@ -12,7 +12,7 @@ Hedef: Mac uygulamasının yaptığı her şeyi tarayıcıda yapan, Windows'ta C
 - Arayüz dili Türkçe, metinler Mac uygulamasıyla aynı. Görünüm Mac uygulamasına benzesin (koyu/açık tema, kartlar).
 - Donanım yokken de açılmalı: "bağlı değil" durumunda demo/taslak verisi gösterilebilir ama gerçek veri gibi sunulmamalı (Mac README'deki kural).
 
-## Ortak durum: `js/state.js` (H1 yazar; diğerleri sadece kullanır)
+## Ortak durum: `js/state.js` (yalnız kabuk yazar)
 ```js
 import { store } from './state.js';
 store.get('config')            // tüm ayar nesnesi (Mac'teki model.config ile aynı JSON şekli)
@@ -20,37 +20,25 @@ store.set('config.layers', v)  // nokta yolu; 'config:changed' olayı yayar ve l
 store.on('olay', fn) / store.off('olay', fn) / store.emit('olay', veri)
 ```
 Olaylar:
-- `conn:status`  {kind: 'serial'|'ble'|null, connected: bool, info?: string}      (H2 yayar)
-- `sensor:frame` {t: ms, raw: number[12], extra?: {...}}  kanal sırası Mac'tekiyle aynı (KEY0..11) (H2 yayar)
-- `device:event` {type, ...} seri/BLE'den gelen diğer durum paketleri (katman, hız, köprü, aydınlatma) (H2 yayar)
+- `conn:status`  {kind: 'serial'|'ble'|null, connected: bool, info?: string}     
+- `sensor:frame` {t: ms, raw: number[12], extra?: {...}}  kanal sırası Mac'tekiyle aynı (KEY0..11)
+- `device:event` {type, ...} seri/BLE'den gelen diğer durum paketleri (katman, hız, köprü, aydınlatma)
 - `config:changed` {path}  (state.js yayar)
-- `page:change` {page}     (H1 yayar)
-Cihaza gönderme: `import { device } from './device.js'` → `device.send(type, payload)` (H2 yazar; bağlı değilse false döner).
+- `page:change` {page}
+Cihaza gönderme: `import { device } from './device.js'` → `device.send(type, payload)` (bağlı değilse false döner).
 
 ## Sayfalar
-Her sayfa modülü: `export function mount(el)`, `export function unmount()`. H1 menüden çağırır.
+Her sayfa modülü: `export function mount(el)`, `export function unmount()`. Kabuk menüden çağırır.
 Sayfa adları (Mac ile aynı): "Canlı test", "Katmanlar", "Oyun profili", "Aydınlatma", "Özellikler".
 
-## Dosya sahipliği (BAŞKASININ DOSYASINA YAZMA)
-| Ajan | Dosyalar |
+## Modüller
+| Modül | Dosyalar |
 |---|---|
-| H1 kabuk | `index.html`, `css/app.css`, `js/app.js`, `js/state.js`, `js/config.js` (config şeması, varsayılan, içe/dışa aktarma, doğrulama), `js/page_ozellikler.js`, `README.md` |
-| H2 bağlantı | `js/device.js`, `js/serial.js`, `js/ble.js`, `js/protocol.js`, `js/demo_source.js` (bağlı değilken sahte veri, açıkça "demo" etiketli) |
-| H3 3D | `js/model3d.js`, `assets/macropad.glb` (usdz'den dönüştür), `assets/` altındaki 3D ile ilgili dosyalar |
-| H4 canlı test | `js/page_canli.js`, `js/charts.js` |
-| H5 ayar sayfaları | `js/page_katmanlar.js`, `js/page_oyun.js`, `js/page_aydinlatma.js` |
+| kabuk | `index.html`, `css/app.css`, `js/app.js`, `js/state.js`, `js/config.js` (config şeması, varsayılan, içe/dışa aktarma, doğrulama), `js/page_ozellikler.js`, `README.md` |
+| bağlantı | `js/device.js`, `js/serial.js`, `js/ble.js`, `js/protocol.js`, `js/demo_source.js` (bağlı değilken sahte veri, açıkça "demo" etiketli) |
+| 3D | `js/model3d.js`, `assets/macropad.glb` (usdz'den dönüştür), `assets/` altındaki 3D ile ilgili dosyalar |
+| canlı test | `js/page_canli.js`, `js/charts.js` |
+| ayar sayfaları | `js/page_katmanlar.js`, `js/page_oyun.js`, `js/page_aydinlatma.js` |
 
-Başka bir dosyaya ihtiyacın olursa kendi dosyanda yaz; başkasının dosyasından bir şey bekliyorsan sözleşmedeki imzaya güven ve `durum/` dosyana not düş.
-3D görünüm sayfalarda kullanılacaksa: `import { createModelView } from './model3d.js'` → `createModelView(el, {onKeyClick(i){}})` → `{setKeyDepth(i, 0..1), setLeds(colors[12]), setLayer(n), dispose()}` (H3 yazar).
+3D görünüm sayfalarda kullanılacaksa: `import { createModelView } from './model3d.js'` → `createModelView(el, {onKeyClick(i){}})` → `{setKeyDepth(i, 0..1), setLeds(colors[12]), setLayer(n), dispose()}`.
 
-## İlerleme
-Her ajan `durum/H<n>.md` dosyasına sık sık `SS:DD — ne yaptı / ne yapıyor` satırı ekler; bitince "BİTTİ" ve test özeti yazar.
-
-## Ek görev (2. dalga) — eksik sayfalar
-Mevcut dosyaların hepsi BİTTİ ve test edildi; bunlara DOKUNMA (gerekirse durum dosyana not düş).
-| Ajan | Dosya | Swift kaynağı (Native.swift) |
-|---|---|---|
-| H6 | `js/page_hall.js` ("Hall ayarları") | `HallView` |
-| H7 | `js/page_guc.js` ("Güç ve pil") | `PowerView` |
-| H8 | `js/page_gelismis.js` ("Gelişmiş": SOCD, joystick ve makro taslakları) | `AdvancedView` |
-app.js bu dosyaları zaten bu adlarla dinamik import ediyor. Mevcut sayfaların (ör. js/page_aydinlatma.js, js/page_katmanlar.js) stilini, store/device kullanımını ve css/app.css sınıflarını örnek al; config alanları js/config.js içinde (eksik alan gerekiyorsa config.js'i DEĞİŞTİRME, kendi dosyanda varsayılanla oku ve durum dosyana yaz).

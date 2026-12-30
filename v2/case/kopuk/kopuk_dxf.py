@@ -1,5 +1,5 @@
 """Plaka köpüğü (plaka–PCB arası) ve pil köpüğü: lazer kesim DXF + 3D model için JSON + önizleme.
-Koordinat: kart koordinatı (mm), plaka ile aynı (v2/case/fable/plaka_dxf.py). Ölçüler 'doğrulanmadı' (fiziksel ölçüm yok)."""
+Koordinat: kart koordinatı (mm), plaka ile aynı (v2/case/govde/plaka_dxf.py). Ölçüler 'doğrulanmadı' (fiziksel ölçüm yok)."""
 import json, os
 import ezdxf
 from shapely.geometry import box, Polygon, MultiPolygon, Point
@@ -7,7 +7,7 @@ from shapely.ops import unary_union
 from PIL import Image, ImageDraw
 
 H = os.path.dirname(os.path.abspath(__file__))
-P = json.load(open(os.path.join(H, "..", "fable", "parametreler.json")))
+P = json.load(open(os.path.join(H, "..", "govde", "parametreler.json")))
 X0, Y0, X1, Y1, R = P["plate"]
 MX = {"MX1": (50.316, 66.897), "MX2": (31.216, 66.824), "MX3": (12.164, 66.901),
       "MX4": (50.276, 47.797), "MX5": (31.176, 47.824), "MX6": (12.116, 47.797),

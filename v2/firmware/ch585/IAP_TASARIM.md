@@ -1,7 +1,7 @@
 # CH585M USBHS IAP / Bootloader Tasarım Planı (Adım 22)
 
 > **Durum:** Tasarım belgesi (kod yazılmadı). Donanım üzerinde test edilmemiş süreler, hızlar ve gözlemler `doğrulanmadı` olarak işaretlenmiştir.
-> **Revizyon 24.11 (Sonnet Ö6–Ö9, K-20..K-22):** komut kodları `0x16/0x96`, bootloader PID'leri ayrıldı, DataFlash `0x6000` A/B imaj durumu + ayrı `enter_iap_req` sayfası + fail-closed, imaj başlığı + `board_id`, 2–3 s kurtarma penceresi, adres/ofset ve BLE_SNV düzeltmeleri.
+> **Revizyon 24.11 (Ö6–Ö9, K-20..K-22):** komut kodları `0x16/0x96`, bootloader PID'leri ayrıldı, DataFlash `0x6000` A/B imaj durumu + ayrı `enter_iap_req` sayfası + fail-closed, imaj başlığı + `board_id`, 2–3 s kurtarma penceresi, adres/ofset ve BLE_SNV düzeltmeleri.
 > **Adres terimi:** *Fiziksel/CPU adresi* = bellek haritasındaki adres (Code Flash `0x00000000..0x0006FFFF`, DataFlash `0x00070000..0x00077FFF`). *DataFlash ofseti* = `EEPROM_*` / `FLASH_ROM_*` API'sine verilen `0x0000..0x7FFF` değeri. Tablolarda ikisi ayrı sütunda yazılır; kodda karıştırılmamalıdır (doğrulanmadı: `FLASH_ROM_*` API'sinin Code Flash için ofset mi fiziksel adres mi beklediği SDK örnekleriyle donanımda sınanmalı).
 > **Hedef donanım:** Klavye kartı (`U1 = CH585M`) ve USB Dongle (`U40 = CH585M`).
 
